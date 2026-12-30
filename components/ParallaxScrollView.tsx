@@ -9,7 +9,7 @@ import Animated, {
 
 import { ThemedView } from '@/components/ThemedView';
 import { useBottomTabOverflow } from '@/components/ui/TabBarBackground';
-import { spacing } from '@/constants/ForestCampTheme';
+import { spacing } from '@/constants/KittyTheme';
 
 const HEADER_HEIGHT = 250;
 

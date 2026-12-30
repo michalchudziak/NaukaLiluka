@@ -1,7 +1,7 @@
 import { StyleSheet, TouchableOpacity, View } from 'react-native';
 import { Button } from '@/components/Button';
 import { ThemedText } from '@/components/ThemedText';
-import { ForestCampTheme, forestCampTypography, spacing } from '@/constants/ForestCampTheme';
+import { KittyTheme, kittyTypography, spacing } from '@/constants/KittyTheme';
 import { useTranslation } from '@/hooks/useTranslation';
 
 interface OnboardingButtonsProps {
@@ -50,8 +50,8 @@ const styles = StyleSheet.create({
     opacity: 0,
   },
   skipText: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 16,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
   },
 });

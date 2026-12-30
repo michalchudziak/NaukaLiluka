@@ -5,44 +5,44 @@ const placZabaw: Book = {
     title: 'Plac zabaw',
     pages: [
       {
-        sentences: ['Karol bawi się na huśtawce.'],
-        image: require('./plac-zabaw-page-01.png'),
+        sentences: ['Fela bawi się na placu.'],
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['Karolcia bawi się na zjeżdżalni.'],
-        image: require('./plac-zabaw-page-02.png'),
+        sentences: ['Olek siedzi na huśtawce.'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['Tata jest na placu.'],
-        image: require('./plac-zabaw-page-03.png'),
+        sentences: ['Kto płacze w piaskownicy?'],
+        image: require('./page-03.jpg'),
       },
       {
-        sentences: ['Mama też jest na placu.'],
-        image: require('./plac-zabaw-page-04.png'),
+        sentences: ['Bronka siedzi i płacze.'],
+        image: require('./page-04.jpg'),
       },
       {
-        sentences: ['Czy Lora bawi się na placu?'],
-        image: require('./plac-zabaw-page-05.png'),
+        sentences: ['Fela buduje duży zamek.'],
+        image: require('./page-05.jpg'),
       },
       {
-        sentences: ['Gdzie jest Lora?'],
-        image: require('./plac-zabaw-page-06.png'),
+        sentences: ['Bronka głośno się śmieje.'],
+        image: require('./page-06.jpg'),
       },
       {
-        sentences: ['Lora bawi się w piaskownicy.'],
-        image: require('./plac-zabaw-page-07.png'),
+        sentences: ['Wszyscy razem są na zjeżdżalni.'],
+        image: require('./page-07.jpg'),
       },
     ],
   },
   words: [
     ['bawi', 'się', 'na'],
     ['placu', 'huśtawce', 'zjeżdżalni'],
-    ['piaskownicy', 'zabawa', 'Czy'],
+    ['piaskownicy', 'płacze', 'śmieje'],
   ],
   sentences: [
-    ['Karol bawi się w domu.', 'Karolcia bawi się w lesie.', 'Lora bawi się w lesie.'],
-    ['Tata jest na huśtawce.', 'Mama jest na huśtawce.', 'Mama jest na zjeżdżalni.'],
-    ['Czy tata jest na huśtawce?', 'Tata jest na zjeżdżalni.', 'Czy tata jest na placu?'],
+    ['Olek bawi się w domu.', 'Bronka bawi się w lesie.', 'Kto bawi się w ogrodzie?'],
+    ['Mama jest na placu.', 'Tata siedzi na zjeżdżalni.', 'Kto jest na huśtawce?'],
+    ['Olek głośno się śmieje.', 'Kto się śmieje?', 'Fela bawi się w piaskownicy.'],
   ],
 };
 

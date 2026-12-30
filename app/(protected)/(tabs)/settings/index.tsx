@@ -4,12 +4,12 @@ import { useRouter } from 'expo-router';
 import { ScrollView, StyleSheet, TouchableOpacity, useWindowDimensions, View } from 'react-native';
 import { ThemedText } from '@/components/ThemedText';
 import {
-  ForestCampTheme,
-  forestCampSoftShadow,
-  forestCampTypography,
-  getForestCampMetrics,
+  getKittyMetrics,
+  KittyTheme,
+  kittySoftShadow,
+  kittyTypography,
   spacing,
-} from '@/constants/ForestCampTheme';
+} from '@/constants/KittyTheme';
 import { useAppSettings } from '@/hooks/useSettings';
 import { useTranslation } from '@/hooks/useTranslation';
 
@@ -29,9 +29,7 @@ function SettingItem({ title, subtitle, icon, onPress, destructive }: SettingIte
           <Ionicons
             name={icon}
             size={22}
-            color={
-              destructive ? ForestCampTheme.colors.danger : ForestCampTheme.colors.primaryStrong
-            }
+            color={destructive ? KittyTheme.colors.danger : KittyTheme.colors.primaryStrong}
           />
         </View>
         <View style={styles.textContainer}>
@@ -40,7 +38,7 @@ function SettingItem({ title, subtitle, icon, onPress, destructive }: SettingIte
           </ThemedText>
           {subtitle && <ThemedText style={styles.settingSubtitle}>{subtitle}</ThemedText>}
         </View>
-        <Ionicons name="chevron-forward" size={18} color={ForestCampTheme.colors.textMuted} />
+        <Ionicons name="chevron-forward" size={18} color={KittyTheme.colors.textMuted} />
       </View>
     </TouchableOpacity>
   );
@@ -51,7 +49,7 @@ export default function SettingsScreen() {
   const router = useRouter();
   const tabBarHeight = useBottomTabBarHeight();
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
   const settings = useAppSettings();
   const childPlanSubtitle =
     settings.onboarding.dailyCommitmentMinutes === null
@@ -142,7 +140,9 @@ export default function SettingsScreen() {
         </View>
 
         <View style={styles.section}>
-          <ThemedText style={styles.sectionTitle}>{t('settings.childProfile.sectionTitle')}</ThemedText>
+          <ThemedText style={styles.sectionTitle}>
+            {t('settings.childProfile.sectionTitle')}
+          </ThemedText>
 
           <View style={styles.sectionContent}>
             <SettingItem
@@ -174,7 +174,7 @@ export default function SettingsScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: ForestCampTheme.colors.background,
+    backgroundColor: KittyTheme.colors.background,
   },
   scrollView: {
     flex: 1,
@@ -188,23 +188,23 @@ const styles = StyleSheet.create({
     marginTop: spacing.xl,
   },
   sectionTitle: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 15,
-    lineHeight: 18,
-    color: ForestCampTheme.colors.textMuted,
+    lineHeight: 23,
+    color: KittyTheme.colors.textMuted,
     marginLeft: spacing.md,
     marginBottom: spacing.sm,
   },
   sectionContent: {
-    backgroundColor: ForestCampTheme.colors.card,
+    backgroundColor: KittyTheme.colors.card,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
-    borderRadius: ForestCampTheme.radius.lg,
+    borderColor: KittyTheme.colors.border,
+    borderRadius: KittyTheme.radius.lg,
     overflow: 'hidden',
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   settingItem: {
-    backgroundColor: ForestCampTheme.colors.card,
+    backgroundColor: KittyTheme.colors.card,
     paddingHorizontal: spacing.lg,
     paddingVertical: spacing.md,
   },
@@ -216,35 +216,35 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 11,
-    backgroundColor: '#e4f0da',
+    backgroundColor: KittyTheme.colors.primarySoft,
     justifyContent: 'center',
     alignItems: 'center',
     marginRight: spacing.md,
   },
   destructiveIcon: {
-    backgroundColor: '#fbe0d8',
+    backgroundColor: KittyTheme.colors.dangerSoft,
   },
   textContainer: {
     flex: 1,
   },
   settingTitle: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 17,
-    lineHeight: 21,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 26,
+    color: KittyTheme.colors.title,
   },
   settingSubtitle: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 13,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
     marginTop: spacing.xxs,
   },
   destructiveText: {
-    color: ForestCampTheme.colors.danger,
+    color: KittyTheme.colors.danger,
   },
   separator: {
     height: 1,
-    backgroundColor: '#dbe8cf',
+    backgroundColor: KittyTheme.colors.border,
     marginLeft: 62,
   },
 });

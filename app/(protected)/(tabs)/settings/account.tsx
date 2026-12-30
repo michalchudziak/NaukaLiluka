@@ -7,12 +7,12 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { AuthInput } from '@/components/auth/auth-input';
 import { ThemedText } from '@/components/ThemedText';
 import {
-  ForestCampTheme,
-  forestCampSoftShadow,
-  forestCampTypography,
-  getForestCampMetrics,
+  getKittyMetrics,
+  KittyTheme,
+  kittySoftShadow,
+  kittyTypography,
   spacing,
-} from '@/constants/ForestCampTheme';
+} from '@/constants/KittyTheme';
 import { useTranslation } from '@/hooks/useTranslation';
 import { authClient } from '@/services/auth-client';
 import { ConvexService } from '@/services/convex';
@@ -81,7 +81,7 @@ export default function AccountSettingsScreen() {
   const router = useRouter();
   const tabBarHeight = useBottomTabBarHeight();
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
   const { data, isPending, refetch } = authClient.useSession();
   const user = data?.user ?? null;
   const [accountProfile, setAccountProfile] = useState<AccountProfile>(null);
@@ -295,7 +295,7 @@ export default function AccountSettingsScreen() {
               <Ionicons
                 name="shield-checkmark-outline"
                 size={26}
-                color={ForestCampTheme.colors.primaryStrong}
+                color={KittyTheme.colors.primaryStrong}
               />
             </View>
 
@@ -452,7 +452,7 @@ export default function AccountSettingsScreen() {
               <Ionicons
                 name="phone-portrait-outline"
                 size={20}
-                color={ForestCampTheme.colors.primaryStrong}
+                color={KittyTheme.colors.primaryStrong}
               />
               <ThemedText style={styles.sessionBody}>
                 {t('settings.account.autoRestore')}
@@ -477,7 +477,7 @@ export default function AccountSettingsScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: ForestCampTheme.colors.background,
+    backgroundColor: KittyTheme.colors.background,
   },
   scrollView: {
     flex: 1,
@@ -489,29 +489,29 @@ const styles = StyleSheet.create({
     gap: spacing.xl,
   },
   pageTitle: {
-    ...forestCampTypography.display,
+    ...kittyTypography.display,
     fontSize: 30,
-    lineHeight: 34,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 45,
+    color: KittyTheme.colors.title,
   },
   pageTitleTablet: {
     fontSize: 38,
-    lineHeight: 42,
+    lineHeight: 57,
   },
   pageDescription: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 15,
     lineHeight: 22,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
   },
   heroCard: {
-    backgroundColor: ForestCampTheme.colors.card,
+    backgroundColor: KittyTheme.colors.card,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.borderStrong,
-    borderRadius: ForestCampTheme.radius.xl,
+    borderColor: KittyTheme.colors.borderStrong,
+    borderRadius: KittyTheme.radius.xl,
     padding: spacing.xl,
     gap: spacing.lg,
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   heroTopRow: {
     flexDirection: 'row',
@@ -524,23 +524,23 @@ const styles = StyleSheet.create({
     borderRadius: 18,
     alignItems: 'center',
     justifyContent: 'center',
-    backgroundColor: '#e1efcf',
+    backgroundColor: KittyTheme.colors.primarySoft,
   },
   heroTextBlock: {
     flex: 1,
     gap: spacing.xs,
   },
   heroTitle: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 22,
-    lineHeight: 26,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 33,
+    color: KittyTheme.colors.title,
   },
   heroSubtitle: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 14,
     lineHeight: 20,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
   },
   metaRow: {
     flexDirection: 'row',
@@ -550,149 +550,149 @@ const styles = StyleSheet.create({
   metaPill: {
     flexGrow: 1,
     minWidth: 140,
-    borderRadius: ForestCampTheme.radius.md,
+    borderRadius: KittyTheme.radius.md,
     borderWidth: 1,
-    borderColor: ForestCampTheme.colors.border,
-    backgroundColor: ForestCampTheme.colors.cardMuted,
+    borderColor: KittyTheme.colors.border,
+    backgroundColor: KittyTheme.colors.cardMuted,
     paddingHorizontal: spacing.lg,
     paddingVertical: spacing.md,
     gap: spacing.xxs,
   },
   metaLabel: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 12,
     lineHeight: 16,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
   },
   metaValue: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 15,
-    lineHeight: 20,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 23,
+    color: KittyTheme.colors.title,
   },
   section: {
     gap: spacing.sm,
   },
   sectionTitle: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 15,
-    lineHeight: 18,
-    color: ForestCampTheme.colors.textMuted,
+    lineHeight: 23,
+    color: KittyTheme.colors.textMuted,
     marginLeft: spacing.md,
   },
   sectionDescription: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 14,
     lineHeight: 20,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
     marginHorizontal: spacing.md,
   },
   card: {
-    backgroundColor: ForestCampTheme.colors.card,
+    backgroundColor: KittyTheme.colors.card,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
-    borderRadius: ForestCampTheme.radius.lg,
+    borderColor: KittyTheme.colors.border,
+    borderRadius: KittyTheme.radius.lg,
     padding: spacing.lg,
     gap: spacing.lg,
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   readonlyRow: {
     gap: spacing.sm,
   },
   readonlyLabel: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 14,
-    lineHeight: 18,
-    color: ForestCampTheme.colors.textMuted,
+    lineHeight: 21,
+    color: KittyTheme.colors.textMuted,
   },
   readonlyValue: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 16,
     lineHeight: 22,
-    color: ForestCampTheme.colors.title,
+    color: KittyTheme.colors.title,
   },
   separator: {
     height: 1,
-    backgroundColor: ForestCampTheme.colors.border,
+    backgroundColor: KittyTheme.colors.border,
   },
   helperText: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 13,
     lineHeight: 18,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
   },
   feedbackBox: {
-    borderRadius: ForestCampTheme.radius.md,
+    borderRadius: KittyTheme.radius.md,
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.md,
   },
   feedbackError: {
-    backgroundColor: '#fff1ed',
+    backgroundColor: KittyTheme.colors.dangerSoft,
     borderWidth: 1,
-    borderColor: '#f0b0a4',
+    borderColor: KittyTheme.colors.dangerBorder,
   },
   feedbackOk: {
-    backgroundColor: '#edf6e7',
+    backgroundColor: KittyTheme.colors.successSoft,
     borderWidth: 1,
-    borderColor: '#b8d49f',
+    borderColor: KittyTheme.colors.success,
   },
   feedbackErrorText: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 13,
     lineHeight: 18,
-    color: ForestCampTheme.colors.danger,
+    color: KittyTheme.colors.danger,
   },
   feedbackOkText: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 13,
     lineHeight: 18,
-    color: ForestCampTheme.colors.primaryStrong,
+    color: KittyTheme.colors.primaryStrong,
   },
   actionButton: {
     minHeight: 56,
-    borderRadius: ForestCampTheme.radius.md,
+    borderRadius: KittyTheme.radius.md,
     justifyContent: 'center',
     alignItems: 'center',
     paddingHorizontal: spacing.xl,
     paddingVertical: spacing.lg,
   },
   actionButtonPrimary: {
-    backgroundColor: ForestCampTheme.colors.primary,
+    backgroundColor: KittyTheme.colors.primary,
   },
   actionButtonDanger: {
-    backgroundColor: '#f7d7cf',
+    backgroundColor: KittyTheme.colors.dangerSoft,
     borderWidth: 1,
-    borderColor: '#e5a798',
+    borderColor: KittyTheme.colors.dangerBorder,
   },
   actionButtonDisabled: {
     opacity: 0.6,
   },
   actionButtonText: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 16,
-    lineHeight: 20,
-    color: '#ffffff',
+    lineHeight: 24,
+    color: KittyTheme.colors.onPrimary,
   },
   actionButtonDangerText: {
-    color: ForestCampTheme.colors.danger,
+    color: KittyTheme.colors.danger,
   },
   actionButtonTextDisabled: {
-    color: '#eef3e8',
+    color: KittyTheme.colors.onPrimary,
   },
   sessionRow: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: spacing.md,
-    borderRadius: ForestCampTheme.radius.md,
-    backgroundColor: ForestCampTheme.colors.cardMuted,
+    borderRadius: KittyTheme.radius.md,
+    backgroundColor: KittyTheme.colors.cardMuted,
     paddingHorizontal: spacing.lg,
     paddingVertical: spacing.md,
   },
   sessionBody: {
     flex: 1,
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 14,
     lineHeight: 20,
-    color: ForestCampTheme.colors.text,
+    color: KittyTheme.colors.text,
   },
 });

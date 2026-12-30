@@ -2,55 +2,47 @@ import type { Book } from '@/types/book';
 
 const muzyka: Book = {
   book: {
-    title: 'Wieczór z muzyką',
+    title: 'Domowy koncert',
     pages: [
       {
-        sentences: ['Dziś Tata gra muzykę.'],
-        image: require('./muzyka-page-01.png'),
+        sentences: ['Dziś w domu jest koncert.'],
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['Karol tańczy w domu.'],
-        image: require('./muzyka-page-02.png'),
+        sentences: ['Olek gra na bębnie.'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['Karolcia głośno się śmieje.'],
-        image: require('./muzyka-page-03.png'),
+        sentences: ['Tata głośno gra na trąbce.'],
+        image: require('./page-03.jpg'),
       },
       {
-        sentences: ['Lora też tańczy w domu.'],
-        image: require('./muzyka-page-04.png'),
+        sentences: ['Bronka tańczy, Fela się śmieje.'],
+        image: require('./page-04.jpg'),
+      },
+      {
+        sentences: ['Nagle Fela jest zmęczona.'],
+        image: require('./page-05.jpg'),
       },
       {
         sentences: ['Mama cicho śpiewa.'],
-        image: require('./muzyka-page-05.png'),
+        image: require('./page-06.jpg'),
       },
       {
-        sentences: ['Karol jest zmęczony.'],
-        image: require('./muzyka-page-06.png'),
-      },
-      {
-        sentences: ['Karolcia jest zmęczona.'],
-        image: require('./muzyka-page-07.png'),
-      },
-      {
-        sentences: ['Lora zasypia na kanapie.'],
-        image: require('./muzyka-page-08.png'),
-      },
-      {
-        sentences: ['Potem Tata czyta książkę.'],
-        image: require('./muzyka-page-09.png'),
+        sentences: ['Fela zasypia w łóżku.'],
+        image: require('./page-07.jpg'),
       },
     ],
   },
   words: [
-    ['tańczy', 'śmieje', 'głośno'],
-    ['muzykę', 'gra', 'cicho'],
-    ['zmęczony', 'zmęczona', 'zasypia'],
+    ['gra', 'bębnie', 'tańczy'],
+    ['śpiewa', 'trąbce', 'koncert'],
+    ['zmęczona', 'zasypia', 'łóżku'],
   ],
   sentences: [
-    ['Kto tańczy w domu?', 'Karol tańczy na placu.', 'Lora głośno się śmieje.'],
-    ['Mama gra muzykę w domu.', 'Czy Tata gra muzykę?', 'Karolcia cicho śpiewa.'],
-    ['Tata jest zmęczony.', 'Czy Karolcia jest zmęczona?', 'Lora zasypia w domu.'],
+    ['Dziadek gra na bębnie.', 'Kto tańczy w domu?', 'Babcia tańczy w kuchni.'],
+    ['Mama śpiewa w kuchni.', 'Gdzie jest koncert?', 'Kto gra na trąbce?'],
+    ['Bronka jest zmęczona.', 'Olek zasypia w domu.', 'Tata śpi w łóżku.'],
   ],
 };
 

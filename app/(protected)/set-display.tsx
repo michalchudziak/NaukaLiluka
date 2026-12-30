@@ -19,7 +19,7 @@ import {
 } from '@/components/shapes';
 import { ThemedText } from '@/components/ThemedText';
 import { ThemedView } from '@/components/ThemedView';
-import { spacing } from '@/constants/ForestCampTheme';
+import { spacing } from '@/constants/KittyTheme';
 import { useAppSettings } from '@/hooks/useSettings';
 import { useTimedPresentation } from '@/hooks/useTimedPresentation';
 

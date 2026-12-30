@@ -11,7 +11,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { OnboardingButtons } from '@/components/onboarding/OnboardingButtons';
 import { OnboardingDots } from '@/components/onboarding/OnboardingDots';
 import { ThemedText } from '@/components/ThemedText';
-import { ForestCampTheme, forestCampTypography, spacing } from '@/constants/ForestCampTheme';
+import { KittyTheme, kittyTypography, spacing } from '@/constants/KittyTheme';
 import { onboardingSteps } from '@/content/onboarding';
 import { useTranslation } from '@/hooks/useTranslation';
 
@@ -112,7 +112,7 @@ export function OnboardingScreen({ onComplete }: OnboardingScreenProps) {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: ForestCampTheme.colors.background,
+    backgroundColor: KittyTheme.colors.background,
   },
   carouselWrapper: {
     flex: 1,
@@ -137,17 +137,17 @@ const styles = StyleSheet.create({
     gap: spacing.sm,
   },
   title: {
-    ...forestCampTypography.display,
+    ...kittyTypography.display,
     fontSize: 28,
-    lineHeight: 36,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 42,
+    color: KittyTheme.colors.title,
     textAlign: 'center',
   },
   description: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 17,
     lineHeight: 24,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
     textAlign: 'center',
   },
 });

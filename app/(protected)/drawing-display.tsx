@@ -11,7 +11,7 @@ import Animated, {
 import { AutoSizeText } from '@/components/AutoSizeText';
 import { ThemedText } from '@/components/ThemedText';
 import { ThemedView } from '@/components/ThemedView';
-import { spacing } from '@/constants/ForestCampTheme';
+import { spacing } from '@/constants/KittyTheme';
 import drawingSets from '@/content/drawings';
 import { useCompleteDrawingSession } from '@/hooks/useDrawings';
 import { useAppSettings } from '@/hooks/useSettings';

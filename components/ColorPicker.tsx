@@ -2,12 +2,12 @@ import { StyleSheet, TouchableOpacity, useWindowDimensions, View } from 'react-n
 import { ThemedText } from '@/components/ThemedText';
 import { ThemedView } from '@/components/ThemedView';
 import {
-  ForestCampTheme,
-  forestCampSoftShadow,
-  forestCampTypography,
-  getForestCampMetrics,
+  getKittyMetrics,
+  KittyTheme,
+  kittySoftShadow,
+  kittyTypography,
   spacing,
-} from '@/constants/ForestCampTheme';
+} from '@/constants/KittyTheme';
 import { WordColors } from '@/constants/WordColors';
 
 interface ColorPickerProps {
@@ -18,7 +18,7 @@ interface ColorPickerProps {
 
 export function ColorPicker({ selectedColor, onColorSelect, label }: ColorPickerProps) {
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
 
   return (
     <ThemedView style={styles.container}>
@@ -45,19 +45,19 @@ const styles = StyleSheet.create({
   container: {
     alignItems: 'center',
     marginTop: spacing.xl,
-    borderRadius: ForestCampTheme.radius.lg,
-    backgroundColor: ForestCampTheme.colors.cardMuted,
+    borderRadius: KittyTheme.radius.lg,
+    backgroundColor: KittyTheme.colors.cardMuted,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
+    borderColor: KittyTheme.colors.border,
     padding: spacing.lg,
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   label: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 18,
-    lineHeight: 22,
+    lineHeight: 27,
     marginBottom: spacing.md,
-    color: ForestCampTheme.colors.title,
+    color: KittyTheme.colors.title,
   },
   colorSwatches: {
     flexDirection: 'row',
@@ -73,8 +73,8 @@ const styles = StyleSheet.create({
     height: 46,
     borderRadius: 23,
     borderWidth: 2,
-    borderColor: 'rgba(31,58,41,0.2)',
-    ...forestCampSoftShadow,
+    borderColor: KittyTheme.colors.border,
+    ...kittySoftShadow,
   },
   colorSwatchTablet: {
     width: 54,
@@ -82,7 +82,7 @@ const styles = StyleSheet.create({
     borderRadius: 27,
   },
   selectedSwatch: {
-    borderColor: ForestCampTheme.colors.primaryStrong,
+    borderColor: KittyTheme.colors.primaryStrong,
     borderWidth: 3,
   },
 });

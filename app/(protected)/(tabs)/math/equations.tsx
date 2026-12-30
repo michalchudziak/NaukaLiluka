@@ -9,12 +9,12 @@ import { StateActionRow } from '@/components/StateActionRow';
 import { ThemedText } from '@/components/ThemedText';
 import { ThemedView } from '@/components/ThemedView';
 import {
-  ForestCampTheme,
-  forestCampSoftShadow,
-  forestCampTypography,
-  getForestCampMetrics,
+  getKittyMetrics,
+  KittyTheme,
+  kittySoftShadow,
+  kittyTypography,
   spacing,
-} from '@/constants/ForestCampTheme';
+} from '@/constants/KittyTheme';
 import { WordColors } from '@/constants/WordColors';
 import { type EquationSession, useEquationsStatus } from '@/hooks/useMath';
 import { usePresentationLaunch } from '@/hooks/usePresentationLaunch';
@@ -25,14 +25,14 @@ import { getMathRoutineId } from '@/shared/dailyCommitment';
 import { serializeCompletion } from '@/shared/presentation';
 
 // eslint-disable-next-line @typescript-eslint/no-require-imports
-const guideImage = require('@/assets/images/guides/math.png');
+const guideImage = require('@/assets/images/guides/math.jpg');
 
 export default function EquationsScreen() {
   const { t } = useTranslation();
   const router = useRouter();
   const bottomTabBarHeight = useBottomTabBarHeight();
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
   const [selectedColor, setSelectedColor] = useState(WordColors[1].hex);
   const [selectedShape, setSelectedShape] = useState<ShapeType>('circle');
   const { currentDay, completedSessions, dailyData } = useEquationsStatus();
@@ -150,7 +150,7 @@ export default function EquationsScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: ForestCampTheme.colors.background,
+    backgroundColor: KittyTheme.colors.background,
   },
   scrollContent: {
     flexGrow: 1,
@@ -166,18 +166,18 @@ const styles = StyleSheet.create({
   },
   sessionRow: {
     gap: spacing.sm,
-    borderRadius: ForestCampTheme.radius.lg,
-    backgroundColor: ForestCampTheme.colors.card,
+    borderRadius: KittyTheme.radius.lg,
+    backgroundColor: KittyTheme.colors.card,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
+    borderColor: KittyTheme.colors.border,
     padding: spacing.lg,
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   sessionLabel: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 20,
-    lineHeight: 24,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 30,
+    color: KittyTheme.colors.title,
   },
   buttonsContainer: {
     gap: spacing.sm,

@@ -4,12 +4,12 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { NumberInput } from '@/components/settings/NumberInput';
 import { ThemedText } from '@/components/ThemedText';
 import {
-  ForestCampTheme,
-  forestCampSoftShadow,
-  forestCampTypography,
-  getForestCampMetrics,
+  getKittyMetrics,
+  KittyTheme,
+  kittySoftShadow,
+  kittyTypography,
   spacing,
-} from '@/constants/ForestCampTheme';
+} from '@/constants/KittyTheme';
 import { useAppSettings, useSettingsActions } from '@/hooks/useSettings';
 import { useTranslation } from '@/hooks/useTranslation';
 import { DAILY_COMMITMENT_OPTIONS, type DailyCommitmentMinutes } from '@/shared/dailyCommitment';
@@ -18,7 +18,7 @@ export default function ChildProfileSettingsScreen() {
   const { t } = useTranslation();
   const bottomTabBarHeight = useBottomTabBarHeight();
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
   const settings = useAppSettings();
   const { completeOnboardingProfile } = useSettingsActions();
   const childAgeMonths = settings.onboarding.childAgeMonths ?? 12;
@@ -52,7 +52,9 @@ export default function ChildProfileSettingsScreen() {
         <ThemedText style={[styles.pageTitle, metrics.isTablet && styles.pageTitleTablet]}>
           {t('settings.childProfile.title')}
         </ThemedText>
-        <ThemedText style={styles.pageDescription}>{t('settings.childProfile.description')}</ThemedText>
+        <ThemedText style={styles.pageDescription}>
+          {t('settings.childProfile.description')}
+        </ThemedText>
 
         <View style={styles.card}>
           <View style={styles.sectionHeader}>
@@ -122,7 +124,7 @@ export default function ChildProfileSettingsScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: ForestCampTheme.colors.background,
+    backgroundColor: KittyTheme.colors.background,
   },
   scrollView: {
     flex: 1,
@@ -134,59 +136,59 @@ const styles = StyleSheet.create({
     gap: spacing.xl,
   },
   pageTitle: {
-    ...forestCampTypography.display,
+    ...kittyTypography.display,
     fontSize: 30,
-    lineHeight: 34,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 45,
+    color: KittyTheme.colors.title,
   },
   pageTitleTablet: {
     fontSize: 38,
-    lineHeight: 42,
+    lineHeight: 57,
   },
   pageDescription: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 15,
     lineHeight: 22,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
   },
   card: {
-    borderRadius: ForestCampTheme.radius.xl,
+    borderRadius: KittyTheme.radius.xl,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
-    backgroundColor: ForestCampTheme.colors.card,
+    borderColor: KittyTheme.colors.border,
+    backgroundColor: KittyTheme.colors.card,
     padding: spacing.lg,
     gap: spacing.lg,
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   sectionHeader: {
     gap: spacing.xs,
   },
   sectionTitle: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 20,
-    lineHeight: 24,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 30,
+    color: KittyTheme.colors.title,
   },
   sectionDescription: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 14,
     lineHeight: 20,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
   },
   options: {
     gap: spacing.md,
   },
   optionCard: {
-    borderRadius: ForestCampTheme.radius.lg,
+    borderRadius: KittyTheme.radius.lg,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
-    backgroundColor: '#ffffff',
+    borderColor: KittyTheme.colors.border,
+    backgroundColor: KittyTheme.colors.surface,
     padding: spacing.lg,
     gap: spacing.sm,
   },
   optionCardSelected: {
-    borderColor: ForestCampTheme.colors.primaryStrong,
-    backgroundColor: '#f2faee',
+    borderColor: KittyTheme.colors.primaryStrong,
+    backgroundColor: KittyTheme.colors.primarySoft,
   },
   optionCardPressed: {
     opacity: 0.85,
@@ -198,28 +200,28 @@ const styles = StyleSheet.create({
     gap: spacing.sm,
   },
   optionTitle: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 18,
-    lineHeight: 22,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 27,
+    color: KittyTheme.colors.title,
     flex: 1,
   },
   optionBadge: {
     borderRadius: 999,
-    backgroundColor: ForestCampTheme.colors.primary,
+    backgroundColor: KittyTheme.colors.primary,
     paddingHorizontal: spacing.sm,
     paddingVertical: spacing.xs,
   },
   optionBadgeText: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 11,
-    lineHeight: 14,
-    color: '#ffffff',
+    lineHeight: 17,
+    color: KittyTheme.colors.onPrimary,
   },
   optionBody: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 14,
     lineHeight: 20,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
   },
 });

@@ -5,36 +5,40 @@ const ogrod: Book = {
     title: 'Ogród',
     pages: [
       {
-        sentences: ['Mama podlewa kwiaty.'],
-        image: require('./ogrod-page-01.png'),
+        sentences: ['Fela jest w ogrodzie.'],
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['Mama podlewa trawę.'],
-        image: require('./ogrod-page-02.png'),
+        sentences: ['Tata podlewa kwiaty.'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['Mama podlewa drzewo.'],
-        image: require('./ogrod-page-03.png'),
+        sentences: ['Fela siedzi i słucha.'],
+        image: require('./page-03.jpg'),
       },
       {
-        sentences: ['Mama podlewa krzaki.'],
-        image: require('./ogrod-page-04.png'),
+        sentences: ['Kto je marchewkę?'],
+        image: require('./page-04.jpg'),
       },
       {
-        sentences: ['Mama podlewa warzywa.'],
-        image: require('./ogrod-page-05.png'),
+        sentences: ['To jest Bronka.'],
+        image: require('./page-05.jpg'),
+      },
+      {
+        sentences: ['Fela też je marchewkę.'],
+        image: require('./page-06.jpg'),
       },
     ],
   },
   words: [
-    ['podlewa', 'kwiaty', 'trawę'],
-    ['drzewo', 'krzaki', 'warzywa'],
-    ['ogrodzie', 'rosną', 'piękne'],
+    ['Tata', 'podlewa', 'kwiaty'],
+    ['ogrodzie', 'rosną', 'też'],
+    ['Kto', 'je', 'marchewkę'],
   ],
   sentences: [
-    ['Tata podlewa kwiaty.', 'Karolcia podlewa trawę.', 'Karol podlewa kwiaty.'],
-    ['Tata podlewa drzewo.', 'Gdzie rosną krzaki?', 'Karolcia podlewa warzywa.'],
-    ['Gdzie rosną warzywa?', 'Kwiaty rosną w ogrodzie.', 'Krzaki rosną w ogrodzie.'],
+    ['Mama podlewa kwiaty.', 'Tata siedzi w domu.', 'Gdzie są kwiaty?'],
+    ['Tu rosną kwiaty.', 'Olek też jest w ogrodzie.', 'Mama siedzi w ogrodzie.'],
+    ['Kto podlewa kwiaty?', 'Olek je marchewkę.', 'Kto jest w ogrodzie?'],
   ],
 };
 

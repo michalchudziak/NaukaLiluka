@@ -2,39 +2,43 @@ import type { Book } from '@/types/book';
 
 const dom: Book = {
   book: {
-    title: 'Dom',
+    title: 'Fela w domu',
     pages: [
       {
-        sentences: ['Karol jest w domu.'],
-        image: require('./karol-dom.png'),
+        sentences: ['Fela siedzi w domu.'],
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['Karolcia jest w domu.'],
-        image: require('./karolcia-dom.png'),
+        sentences: ['Gdzie są Olek i Bronka?'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['Mama czyta w domu.'],
-        image: require('./mama-dom.png'),
+        sentences: ['Tu są Olek i Bronka.'],
+        image: require('./page-03.jpg'),
       },
       {
-        sentences: ['Tata pracuje w domu.'],
-        image: require('./tata-dom.png'),
+        sentences: ['Mama czyta książkę.'],
+        image: require('./page-04.jpg'),
       },
       {
-        sentences: ['Lora siedzi w domu.'],
-        image: require('./lora-dom.png'),
+        sentences: ['Bronka siedzi i słucha.'],
+        image: require('./page-05.jpg'),
+      },
+      {
+        sentences: ['Olek czyta, Fela słucha.'],
+        image: require('./page-06.jpg'),
       },
     ],
   },
   words: [
     ['w', 'domu', 'siedzi'],
-    ['Mama', 'kanapie', 'pracuje'],
-    ['Tata', 'czyta', 'książkę'],
+    ['Mama', 'czyta', 'książkę'],
+    ['Olek', 'Bronka', 'słucha'],
   ],
   sentences: [
-    ['Karol jest w domu.', 'Gdzie jest mama?', 'Lora siedzi na kanapie.'],
-    ['Mama siedzi w domu.', 'Mama pracuje w domu.', 'Gdzie jest Karolcia?'],
-    ['Mama czyta książkę.', 'Karol pracuje w domu.', 'Karolcia czyta książkę.'],
+    ['Fela jest w domu.', 'Gdzie siedzi mama?', 'Tu siedzi tata.'],
+    ['Mama siedzi w domu.', 'Fela czyta książkę.', 'Mama i tata są w domu.'],
+    ['Olek siedzi w domu.', 'Bronka czyta książkę.', 'Mama czyta i tata słucha.'],
   ],
 };
 

@@ -1,6 +1,6 @@
 import { StyleSheet, Switch, View } from 'react-native';
 import { ThemedText } from '@/components/ThemedText';
-import { ForestCampTheme, forestCampTypography, spacing } from '@/constants/ForestCampTheme';
+import { KittyTheme, kittyTypography, spacing } from '@/constants/KittyTheme';
 
 interface SwitchSettingProps {
   label: string;
@@ -19,7 +19,7 @@ export function SwitchSetting({ label, description, value, onValueChange }: Swit
       <Switch
         value={value}
         onValueChange={onValueChange}
-        trackColor={{ false: '#d3e2c5', true: ForestCampTheme.colors.success }}
+        trackColor={{ false: KittyTheme.colors.track, true: KittyTheme.colors.success }}
         thumbColor="#FFFFFF"
       />
     </View>
@@ -33,21 +33,22 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     paddingHorizontal: spacing.lg,
     paddingVertical: spacing.md,
-    backgroundColor: ForestCampTheme.colors.card,
+    backgroundColor: KittyTheme.colors.card,
   },
   textContainer: {
     flex: 1,
     marginRight: spacing.md,
   },
   label: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 16,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 24,
+    color: KittyTheme.colors.title,
   },
   description: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 13,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
     marginTop: spacing.xs,
     lineHeight: 18,
   },

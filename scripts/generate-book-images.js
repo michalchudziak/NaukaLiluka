@@ -25,11 +25,11 @@ const PROMPTS_IMAGES_DIR = path.join(ROOT, 'prompts', 'images');
 const SUPPORTED_IMAGE_EXTENSIONS = new Set(['.png', '.jpg', '.jpeg', '.webp']);
 
 const FAMILY_CHARACTER_KEYS = new Set([
-  'karol',
-  'karolcia',
+  'fela',
+  'olek',
+  'bronka',
   'mama',
   'tata',
-  'lora',
   'babcia',
   'dziadek',
 ]);
@@ -49,9 +49,12 @@ const STOPWORDS = new Set([
 ]);
 
 const CHARACTER_ALIASES = new Map([
-  ['karola', 'karol'],
-  ['karolowi', 'karol'],
-  ['karolu', 'karol'],
+  ['feli', 'fela'],
+  ['fele', 'fela'],
+  ['olka', 'olek'],
+  ['olkowi', 'olek'],
+  ['bronke', 'bronka'],
+  ['bronki', 'bronka'],
   ['mame', 'mama'],
   ['mamie', 'mama'],
   ['mam', 'mama'],
@@ -64,17 +67,19 @@ const CHARACTER_ALIASES = new Map([
   ['dziadka', 'dziadek'],
   ['dziadku', 'dziadek'],
   ['dziadkowi', 'dziadek'],
-  ['lore', 'lora'],
 ]);
 
 const CHARACTER_HINTS = new Map([
-  ['karol', 'young boy'],
-  ['karolcia', 'young girl'],
-  ['mama', 'adult mother'],
-  ['tata', 'adult father'],
-  ['lora', 'friendly dog'],
-  ['babcia', 'elderly grandmother'],
-  ['dziadek', 'elderly grandfather'],
+  [
+    'fela',
+    'small calico kitten girl, brown patch over her left ear and eye, yellow bow, turquoise pinafore with a sunflower, yellow sneakers',
+  ],
+  ['olek', 'small hedgehog boy, navy checked shirt, mustard shorts'],
+  ['bronka', 'small lavender-grey bunny girl, one folded ear, raspberry overalls, white t-shirt'],
+  ['mama', 'adult cream cat mother, round teal glasses, plum cardigan, mustard dress'],
+  ['tata', 'big chocolate-brown cat father, bottle-green jumper, rolled jeans'],
+  ['babcia', 'elderly silver cat grandmother, white curls, coral shawl, navy dotted dress'],
+  ['dziadek', 'elderly brown cat grandfather, checked flat cap, mustard waistcoat'],
 ]);
 
 const PAGE_REGEX =
@@ -326,7 +331,7 @@ function getMimeType(filePath) {
 }
 
 function preferredStyleReferencePaths(referenceMap) {
-  const preferred = ['karol', 'karolcia', 'mama', 'tata', 'lora'];
+  const preferred = ['cast', 'fela', 'olek', 'bronka', 'mama', 'tata'];
   const paths = [];
 
   for (const key of preferred) {
@@ -363,9 +368,8 @@ function characterPrompt(characterKey) {
     'Show one full-body character in a neutral standing pose.',
     'Keep style consistent with provided references.',
     'Use simple readable shapes for very young children.',
-    'Render as monochrome coloring-page style line art.',
-    'Strictly black and white only: black lines on white background.',
-    'No colors and no gray tones.',
+    'Render as a hand-painted gouache and coloured-pencil picture-book illustration.',
+    'Warm palette of apricot, turquoise, mustard, plum and cream.',
     'No text anywhere: no letters, numbers, logos, captions, signage, or watermark.',
   ].join(' ');
 }
@@ -381,16 +385,15 @@ function pagePrompt(bookTitle, pageSentences, characters) {
     `Book title: ${bookTitle}.`,
     `Scene text: "${pageText}".`,
     characterLine,
-    'Friendly child-safe coloring-page style with clean outlines.',
+    'Friendly gouache picture-book style with soft edges and no black outlines.',
     'Simple composition, easy to understand for a child.',
-    'Strictly black and white only: black lines on white background.',
-    'No colors and no gray tones.',
+    'Warm palette of apricot, turquoise, mustard, plum and cream.',
     'No text anywhere: no letters, numbers, speech bubbles, signs, logos, or watermark.',
   ].join(' ');
 }
 
-function resolveTargetImageName(bookSlug, pageIndex) {
-  return `${bookSlug}-page-${String(pageIndex + 1).padStart(2, '0')}.png`;
+function resolveTargetImageName(pageIndex) {
+  return `page-${String(pageIndex + 1).padStart(2, '0')}.jpg`;
 }
 
 function collectPageReferences(pageCharacters, referenceMap, stylePaths) {
@@ -479,11 +482,18 @@ async function extractImageBufferFromResponsePayload(payload) {
   throw new Error('Image API response is missing both b64_json and url.');
 }
 
-async function buildFormDataWithReferences(prompt, model, size, referencePaths) {
+// The API returns PNG unless told otherwise, so ask for the format the file name promises.
+function outputFormatFor(filePath) {
+  const extension = path.extname(filePath).slice(1).toLowerCase();
+  return extension === 'jpg' ? 'jpeg' : extension;
+}
+
+async function buildFormDataWithReferences(prompt, model, size, outputFormat, referencePaths) {
   const form = new FormData();
   form.append('model', model);
   form.append('prompt', prompt);
   form.append('size', size);
+  form.append('output_format', outputFormat);
 
   for (const referencePath of referencePaths) {
     const bytes = await fs.readFile(referencePath);
@@ -494,9 +504,15 @@ async function buildFormDataWithReferences(prompt, model, size, referencePaths) 
   return form;
 }
 
-async function requestEditedImage(apiKey, prompt, model, size, referencePaths) {
+async function requestEditedImage(apiKey, prompt, model, size, outputFormat, referencePaths) {
   return withRetry(async () => {
-    const form = await buildFormDataWithReferences(prompt, model, size, referencePaths);
+    const form = await buildFormDataWithReferences(
+      prompt,
+      model,
+      size,
+      outputFormat,
+      referencePaths
+    );
     const response = await fetch('https://api.openai.com/v1/images/edits', {
       method: 'POST',
       headers: {
@@ -515,7 +531,7 @@ async function requestEditedImage(apiKey, prompt, model, size, referencePaths) {
   }, 'Image edit request');
 }
 
-async function requestGeneratedImage(apiKey, prompt, model, size) {
+async function requestGeneratedImage(apiKey, prompt, model, size, outputFormat) {
   return withRetry(async () => {
     const response = await fetch('https://api.openai.com/v1/images/generations', {
       method: 'POST',
@@ -527,6 +543,7 @@ async function requestGeneratedImage(apiKey, prompt, model, size) {
         model,
         prompt,
         size,
+        output_format: outputFormat,
       }),
     });
 
@@ -540,12 +557,13 @@ async function requestGeneratedImage(apiKey, prompt, model, size) {
   }, 'Image generation request');
 }
 
-async function generateImageBuffer({ apiKey, prompt, model, size, referencePaths }) {
+async function generateImageBuffer({ apiKey, prompt, model, size, outputPath, referencePaths }) {
+  const outputFormat = outputFormatFor(outputPath);
   if (referencePaths.length > 0) {
-    return requestEditedImage(apiKey, prompt, model, size, referencePaths);
+    return requestEditedImage(apiKey, prompt, model, size, outputFormat, referencePaths);
   }
 
-  return requestGeneratedImage(apiKey, prompt, model, size);
+  return requestGeneratedImage(apiKey, prompt, model, size, outputFormat);
 }
 
 async function readBooks(targetBooks) {
@@ -728,7 +746,7 @@ async function run() {
       }
 
       const targetRelativePath =
-        page.existingImagePath || `./${resolveTargetImageName(book.slug, page.index)}`;
+        page.existingImagePath || `./${resolveTargetImageName(page.index)}`;
       const targetAbsolutePath = path.join(book.directory, targetRelativePath.replace('./', ''));
       page.finalImagePath = targetRelativePath;
 
@@ -790,6 +808,7 @@ async function run() {
       prompt,
       model: options.model,
       size: options.size,
+      outputPath,
       referencePaths,
     });
 
@@ -819,6 +838,7 @@ async function run() {
       prompt,
       model: options.model,
       size: options.size,
+      outputPath: task.outputPath,
       referencePaths,
     });
 

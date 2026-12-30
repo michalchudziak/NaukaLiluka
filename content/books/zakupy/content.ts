@@ -5,40 +5,40 @@ const zakupy: Book = {
     title: 'Zakupy',
     pages: [
       {
-        sentences: ['Mama kupuje chleb.'],
-        image: require('./zakupy-page-01.png'),
+        sentences: ['Mama i Fela są w sklepie.'],
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['Karolcia kupuje słodycze.'],
-        image: require('./zakupy-page-02.png'),
+        sentences: ['Fela ma duży kosz.'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['Tata kupuje mleko.'],
-        image: require('./zakupy-page-03.png'),
+        sentences: ['Mama kupuje mleko i chleb.'],
+        image: require('./page-03.jpg'),
       },
       {
-        sentences: ['Karol kupuje napój.'],
-        image: require('./zakupy-page-04.png'),
+        sentences: ['Tu są słodkie jabłka.'],
+        image: require('./page-04.jpg'),
       },
       {
-        sentences: ['Wszyscy są w sklepie.'],
-        image: require('./zakupy-page-05.png'),
+        sentences: ['Mama płaci, Fela niesie mleko.'],
+        image: require('./page-05.jpg'),
       },
       {
-        sentences: ['Lora jest w domu.'],
-        image: require('./zakupy-page-06.png'),
+        sentences: ['Wszyscy razem jedzą jabłka.'],
+        image: require('./page-06.jpg'),
       },
     ],
   },
   words: [
-    ['sklepie', 'kupuje', 'chleb'],
-    ['mleko', 'napój', 'słodycze'],
-    ['sklep', 'i', 'razem'],
+    ['sklepie', 'kupuje', 'mleko'],
+    ['jabłka', 'słodkie', 'kosz'],
+    ['płaci', 'niesie', 'razem'],
   ],
   sentences: [
-    ['Tata jest w sklepie.', 'Gdzie jest chleb?', 'Karol jest w sklepie.'],
-    ['Gdzie jest mleko?', 'Mama kupuje mleko.', 'Tata kupuje słodycze.'],
-    ['Wszyscy są razem.', 'Mama i Lora są w sklepie.', 'Tata i Karol są w sklepie.'],
+    ['Tata kupuje mleko.', 'Olek jest w sklepie.', 'Kto kupuje chleb?'],
+    ['Bronka ma słodkie jabłka.', 'Gdzie jest kosz?', 'Babcia kupuje jabłka.'],
+    ['Tata niesie kosz.', 'Dziadek płaci w sklepie.', 'Wszyscy są razem w domu.'],
   ],
 };
 

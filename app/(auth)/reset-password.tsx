@@ -5,7 +5,7 @@ import { AuthFormShell } from '@/components/auth/auth-form-shell';
 import { AuthInput } from '@/components/auth/auth-input';
 import { Button } from '@/components/Button';
 import { ThemedText } from '@/components/ThemedText';
-import { ForestCampTheme, forestCampTypography, spacing } from '@/constants/ForestCampTheme';
+import { KittyTheme, kittyTypography, spacing } from '@/constants/KittyTheme';
 import { useTranslation } from '@/hooks/useTranslation';
 import { authClient } from '@/services/auth-client';
 
@@ -137,31 +137,31 @@ export default function ResetPasswordScreen() {
 
 const styles = StyleSheet.create({
   errorBox: {
-    borderRadius: ForestCampTheme.radius.md,
+    borderRadius: KittyTheme.radius.md,
     borderWidth: 1,
-    borderColor: '#f0b0a4',
-    backgroundColor: '#fff1ed',
+    borderColor: KittyTheme.colors.dangerBorder,
+    backgroundColor: KittyTheme.colors.dangerSoft,
     padding: spacing.md,
   },
   errorText: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 14,
     lineHeight: 20,
-    color: ForestCampTheme.colors.danger,
+    color: KittyTheme.colors.danger,
     textAlign: 'center',
   },
   successBox: {
-    borderRadius: ForestCampTheme.radius.md,
+    borderRadius: KittyTheme.radius.md,
     borderWidth: 1,
-    borderColor: '#b8d49f',
-    backgroundColor: '#edf6e7',
+    borderColor: KittyTheme.colors.success,
+    backgroundColor: KittyTheme.colors.successSoft,
     padding: spacing.md,
   },
   successText: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 14,
     lineHeight: 20,
-    color: ForestCampTheme.colors.primaryStrong,
+    color: KittyTheme.colors.primaryStrong,
     textAlign: 'center',
   },
   button: {

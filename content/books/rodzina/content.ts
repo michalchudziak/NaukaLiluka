@@ -2,39 +2,43 @@ import type { Book } from '@/types/book';
 
 const rodzina: Book = {
   book: {
-    title: 'Rodzina',
+    title: 'Rodzina Feli',
     pages: [
       {
-        sentences: ['To jest Karol.'],
-        image: require('./karol.jpg'),
+        sentences: ['To jest Fela.'],
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['To jest Karolcia.'],
-        image: require('./karolcia.jpg'),
+        sentences: ['Gdzie są mama i tata?'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['To jest mama.'],
-        image: require('./mama.jpg'),
+        sentences: ['Tu jest mama.'],
+        image: require('./page-03.jpg'),
+      },
+      {
+        sentences: ['Gdzie jest tata?'],
+        image: require('./page-04.jpg'),
       },
       {
         sentences: ['To jest tata.'],
-        image: require('./tata.jpg'),
+        image: require('./page-05.jpg'),
       },
       {
-        sentences: ['To jest Lora.'],
-        image: require('./lora.jpg'),
+        sentences: ['Tu są mama, tata i Fela.'],
+        image: require('./page-06.jpg'),
       },
     ],
   },
   words: [
-    ['brudna', 'jest', 'Karol'],
-    ['Lora', 'mama', 'Gdzie'],
-    ['To', 'tata', 'Karolcia'],
+    ['To', 'jest', 'Fela'],
+    ['Gdzie', 'mama', 'tata'],
+    ['Tu', 'są', 'i'],
   ],
   sentences: [
     [],
-    ['Gdzie jest mama?', 'Gdzie jest Karol?', 'Gdzie jest Lora?'],
-    ['Karolcia jest brudna.', 'Lora jest brudna.', 'Gdzie jest tata?'],
+    ['Gdzie jest Fela?', 'Gdzie jest mama?', 'To jest mama.'],
+    ['Tu jest Fela.', 'Tu jest tata.', 'Tu są Fela i mama.'],
   ],
 };
 

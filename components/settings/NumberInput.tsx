@@ -9,7 +9,7 @@ import {
   View,
 } from 'react-native';
 import { ThemedText } from '@/components/ThemedText';
-import { ForestCampTheme, forestCampTypography, spacing } from '@/constants/ForestCampTheme';
+import { KittyTheme, kittyTypography, spacing } from '@/constants/KittyTheme';
 import { parseNumberDraft } from '@/shared/numberInput';
 
 interface NumberInputProps {
@@ -70,11 +70,7 @@ export function NumberInput({
           <Ionicons
             name="remove"
             size={20}
-            color={
-              stepValue <= min
-                ? ForestCampTheme.colors.textMuted
-                : ForestCampTheme.colors.primaryStrong
-            }
+            color={stepValue <= min ? KittyTheme.colors.textMuted : KittyTheme.colors.primaryStrong}
           />
         </TouchableOpacity>
 
@@ -105,11 +101,7 @@ export function NumberInput({
           <Ionicons
             name="add"
             size={20}
-            color={
-              stepValue >= max
-                ? ForestCampTheme.colors.textMuted
-                : ForestCampTheme.colors.primaryStrong
-            }
+            color={stepValue >= max ? KittyTheme.colors.textMuted : KittyTheme.colors.primaryStrong}
           />
         </TouchableOpacity>
       </View>
@@ -124,7 +116,7 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     paddingHorizontal: spacing.lg,
     paddingVertical: spacing.md,
-    backgroundColor: ForestCampTheme.colors.card,
+    backgroundColor: KittyTheme.colors.card,
   },
   containerStacked: {
     flexDirection: 'column',
@@ -132,9 +124,10 @@ const styles = StyleSheet.create({
     gap: spacing.md,
   },
   label: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 16,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 24,
+    color: KittyTheme.colors.title,
     flex: 1,
   },
   controls: {
@@ -145,7 +138,7 @@ const styles = StyleSheet.create({
     minWidth: 34,
     minHeight: 34,
     borderRadius: 10,
-    backgroundColor: ForestCampTheme.colors.cardMuted,
+    backgroundColor: KittyTheme.colors.cardMuted,
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -163,14 +156,14 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     fontSize: 17,
     borderRadius: 10,
-    backgroundColor: '#eff7e8',
-    color: ForestCampTheme.colors.title,
-    ...forestCampTypography.heading,
+    backgroundColor: KittyTheme.colors.primarySoft,
+    color: KittyTheme.colors.title,
+    ...kittyTypography.heading,
   },
   suffix: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 14,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
     marginLeft: spacing.xs,
   },
 });

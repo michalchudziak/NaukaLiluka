@@ -5,7 +5,7 @@ import { AuthFormShell } from '@/components/auth/auth-form-shell';
 import { AuthInput } from '@/components/auth/auth-input';
 import { Button } from '@/components/Button';
 import { ThemedText } from '@/components/ThemedText';
-import { ForestCampTheme, forestCampTypography, spacing } from '@/constants/ForestCampTheme';
+import { KittyTheme, kittyTypography, spacing } from '@/constants/KittyTheme';
 import { useTranslation } from '@/hooks/useTranslation';
 import { authClient, isAuthConfigured } from '@/services/auth-client';
 
@@ -119,27 +119,27 @@ export default function SignInScreen() {
 
 const styles = StyleSheet.create({
   errorBox: {
-    borderRadius: ForestCampTheme.radius.md,
+    borderRadius: KittyTheme.radius.md,
     borderWidth: 1,
-    borderColor: '#f0b0a4',
-    backgroundColor: '#fff1ed',
+    borderColor: KittyTheme.colors.dangerBorder,
+    backgroundColor: KittyTheme.colors.dangerSoft,
     padding: spacing.md,
   },
   errorText: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 14,
     lineHeight: 20,
-    color: ForestCampTheme.colors.danger,
+    color: KittyTheme.colors.danger,
     textAlign: 'center',
   },
   forgotPasswordRow: {
     alignItems: 'flex-end',
   },
   forgotPasswordLink: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 14,
     lineHeight: 20,
-    color: ForestCampTheme.colors.primaryStrong,
+    color: KittyTheme.colors.primaryStrong,
   },
   button: {
     width: '100%',

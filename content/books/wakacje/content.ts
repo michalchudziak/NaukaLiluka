@@ -2,39 +2,47 @@ import type { Book } from '@/types/book';
 
 const wakacje: Book = {
   book: {
-    title: 'Wakacje',
+    title: 'Wakacje nad morzem',
     pages: [
       {
-        sentences: ['Wakacje są długie.'],
-        image: require('./wakacje-page-01.png'),
+        sentences: ['Dziś Fela jedzie nad morze.'],
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['Wakacje są słoneczne.'],
-        image: require('./wakacje-page-02.png'),
+        sentences: ['Tu jest ciepły piasek.'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['Wakacje są wesołe.'],
-        image: require('./wakacje-page-03.png'),
+        sentences: ['Fela buduje zamek.'],
+        image: require('./page-03.jpg'),
       },
       {
-        sentences: ['Wakacje są ciepłe.'],
-        image: require('./wakacje-page-04.png'),
+        sentences: ['Gdzie jest zamek?'],
+        image: require('./page-04.jpg'),
       },
       {
-        sentences: ['Wakacje są udane.'],
-        image: require('./wakacje-page-05.png'),
+        sentences: ['Tu jest morze.'],
+        image: require('./page-05.jpg'),
+      },
+      {
+        sentences: ['Tata buduje duży zamek.'],
+        image: require('./page-06.jpg'),
+      },
+      {
+        sentences: ['Fela wraca do domu i śpi.'],
+        image: require('./page-07.jpg'),
       },
     ],
   },
   words: [
-    ['Wakacje', 'są', 'długie'],
-    ['słoneczne', 'wesołe', 'ciepłe'],
-    ['spokojne', 'udane', 'beztroskie'],
+    ['Dziś', 'jedzie', 'nad'],
+    ['morze', 'piasek', 'ciepły'],
+    ['buduje', 'duży', 'zamek'],
   ],
   sentences: [
-    ['To są piękne warzywa.', 'To jest Karol.', 'Mama pracuje w domu.'],
-    ['To są wesołe warzywa.', 'To są słoneczne krzaki.', 'To jest ciepłe drzewo.'],
-    ['To są spokojne kwiaty.', 'To są beztroskie warzywa.', 'To jest udane drzewo.'],
+    ['Dziś tata jest w domu.', 'Olek jedzie do domu.', 'Kto jedzie do lasu?'],
+    ['Mama jedzie nad morze.', 'Gdzie jest piasek?', 'Dziś piasek jest ciepły.'],
+    ['Olek buduje duży zamek.', 'Kto buduje zamek?', 'Bronka też buduje zamek.'],
   ],
 };
 

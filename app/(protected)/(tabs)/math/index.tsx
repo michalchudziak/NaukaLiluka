@@ -5,22 +5,22 @@ import { GuideCard } from '@/components/GuideCard';
 import { StateActionRow } from '@/components/StateActionRow';
 import { ThemedText } from '@/components/ThemedText';
 import {
-  ForestCampTheme,
-  forestCampSoftShadow,
-  forestCampTypography,
-  getForestCampMetrics,
+  getKittyMetrics,
+  KittyTheme,
+  kittySoftShadow,
+  kittyTypography,
   spacing,
-} from '@/constants/ForestCampTheme';
+} from '@/constants/KittyTheme';
 import { useEquationsStatus, useMathStatus } from '@/hooks/useMath';
 import { useRoutinePlan } from '@/hooks/useRoutinePlan';
 import { useTranslation } from '@/hooks/useTranslation';
 
 // eslint-disable-next-line @typescript-eslint/no-require-imports
-const guideImage = require('@/assets/images/guides/math.png');
+const guideImage = require('@/assets/images/guides/math.jpg');
 
 export default function MathScreen() {
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
   const { t } = useTranslation();
   const router = useRouter();
   const tabBarHeight = useBottomTabBarHeight();
@@ -119,7 +119,7 @@ export default function MathScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: ForestCampTheme.colors.background,
+    backgroundColor: KittyTheme.colors.background,
   },
   content: {
     flexGrow: 1,
@@ -129,14 +129,14 @@ const styles = StyleSheet.create({
   },
   heroCard: {
     width: '100%',
-    borderRadius: ForestCampTheme.radius.lg,
+    borderRadius: KittyTheme.radius.lg,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
-    backgroundColor: ForestCampTheme.colors.card,
+    borderColor: KittyTheme.colors.border,
+    backgroundColor: KittyTheme.colors.card,
     padding: spacing.lg,
     gap: spacing.md,
     alignSelf: 'center',
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   heroHeader: {
     flexDirection: 'row',
@@ -144,32 +144,34 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   heroTitle: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 18,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 27,
+    color: KittyTheme.colors.title,
   },
   percentBadge: {
     borderRadius: 999,
-    backgroundColor: '#dcefd1',
+    backgroundColor: KittyTheme.colors.primarySoft,
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.xs,
   },
   percentBadgeText: {
-    ...forestCampTypography.heading,
-    color: ForestCampTheme.colors.primaryStrong,
+    ...kittyTypography.heading,
+    color: KittyTheme.colors.primaryStrong,
     fontSize: 14,
+    lineHeight: 21,
   },
   progressTrack: {
     width: '100%',
     height: 10,
     borderRadius: 999,
-    backgroundColor: '#dbe9cf',
+    backgroundColor: KittyTheme.colors.track,
     overflow: 'hidden',
   },
   progressFill: {
     height: '100%',
     borderRadius: 999,
-    backgroundColor: ForestCampTheme.colors.primary,
+    backgroundColor: KittyTheme.colors.primary,
   },
   heroStats: {
     flexDirection: 'row',
@@ -178,35 +180,36 @@ const styles = StyleSheet.create({
     gap: spacing.sm,
   },
   heroStatsText: {
-    ...forestCampTypography.body,
-    color: ForestCampTheme.colors.textMuted,
+    ...kittyTypography.body,
+    color: KittyTheme.colors.textMuted,
     fontSize: 14,
     flex: 1,
   },
   nextButton: {
     minHeight: 38,
-    borderRadius: ForestCampTheme.radius.sm,
+    borderRadius: KittyTheme.radius.sm,
     borderWidth: 1,
-    borderColor: ForestCampTheme.colors.primaryStrong,
-    backgroundColor: ForestCampTheme.colors.primary,
+    borderColor: KittyTheme.colors.primaryStrong,
+    backgroundColor: KittyTheme.colors.primary,
     justifyContent: 'center',
     alignItems: 'center',
     paddingHorizontal: spacing.md,
   },
   nextButtonText: {
-    ...forestCampTypography.heading,
-    color: '#fff',
+    ...kittyTypography.heading,
+    color: KittyTheme.colors.onPrimary,
     fontSize: 12,
+    lineHeight: 18,
   },
   moduleCard: {
     width: '100%',
-    borderRadius: ForestCampTheme.radius.lg,
+    borderRadius: KittyTheme.radius.lg,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
-    backgroundColor: ForestCampTheme.colors.card,
+    borderColor: KittyTheme.colors.border,
+    backgroundColor: KittyTheme.colors.card,
     padding: spacing.md,
     gap: spacing.sm,
     alignSelf: 'center',
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
 });

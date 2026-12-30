@@ -6,51 +6,43 @@ const deszcz: Book = {
     pages: [
       {
         sentences: ['Dziś pada deszcz.'],
-        image: require('./deszcz-page-01.png'),
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['Mama ma parasol.'],
-        image: require('./deszcz-page-02.png'),
+        sentences: ['Fela ma kalosze i parasol.'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['Karol ma kalosze.'],
-        image: require('./deszcz-page-03.png'),
+        sentences: ['Olek widzi kałuże.'],
+        image: require('./page-03.jpg'),
       },
       {
-        sentences: ['Karolcia widzi kałuże na placu.'],
-        image: require('./deszcz-page-04.png'),
+        sentences: ['Fela skacze i głośno się śmieje.'],
+        image: require('./page-04.jpg'),
       },
       {
-        sentences: ['Lora szybko biegnie do domu.'],
-        image: require('./deszcz-page-05.png'),
+        sentences: ['Nagle Fela jest mokra.'],
+        image: require('./page-05.jpg'),
       },
       {
-        sentences: ['Dziś kalosze są mokre.'],
-        image: require('./deszcz-page-06.png'),
+        sentences: ['Mama suszy kalosze.'],
+        image: require('./page-06.jpg'),
       },
       {
-        sentences: ['Dziś chmury są ciemne.'],
-        image: require('./deszcz-page-07.png'),
-      },
-      {
-        sentences: ['Tata suszy parasol w domu.'],
-        image: require('./deszcz-page-08.png'),
-      },
-      {
-        sentences: ['Wszyscy są w domu.'],
-        image: require('./deszcz-page-09.png'),
+        sentences: ['Wszyscy piją mleko.'],
+        image: require('./page-07.jpg'),
       },
     ],
   },
   words: [
-    ['deszcz', 'pada', 'parasol'],
-    ['kalosze', 'kałuże', 'mokre'],
-    ['chmury', 'ciemne', 'suszy'],
+    ['pada', 'deszcz', 'parasol'],
+    ['kalosze', 'kałuże', 'skacze'],
+    ['mokra', 'suszy', 'piją'],
   ],
   sentences: [
-    ['Gdzie pada deszcz?', 'Tata ma parasol.', 'Tata idzie do domu.'],
-    ['Karol ma mokre kalosze.', 'Czy kalosze są mokre?', 'Karolcia widzi kałuże.'],
-    ['Dziś chmury są ciemne i mokre.', 'Tata suszy parasol.', 'Potem Karol wraca do domu.'],
+    ['Tata ma parasol.', 'Gdzie pada deszcz?', 'Olek niesie parasol.'],
+    ['Bronka skacze w domu.', 'Gdzie są kalosze?', 'Tu są kałuże.'],
+    ['Bronka jest mokra.', 'Tata suszy parasol.', 'Olek i Bronka piją mleko.'],
   ],
 };
 

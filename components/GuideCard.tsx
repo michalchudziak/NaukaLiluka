@@ -7,12 +7,12 @@ import {
 } from 'react-native';
 import { ThemedText } from '@/components/ThemedText';
 import {
-  ForestCampTheme,
-  forestCampSoftShadow,
-  forestCampTypography,
-  getForestCampMetrics,
+  getKittyMetrics,
+  KittyTheme,
+  kittySoftShadow,
+  kittyTypography,
   spacing,
-} from '@/constants/ForestCampTheme';
+} from '@/constants/KittyTheme';
 
 type GuideCardProps = {
   image: ImageSourcePropType;
@@ -22,7 +22,7 @@ type GuideCardProps = {
 
 export function GuideCard({ image, title, body }: GuideCardProps) {
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
   const imageSize = Math.min(width * 0.35, 160);
 
   return (
@@ -45,13 +45,13 @@ export function GuideCard({ image, title, body }: GuideCardProps) {
 const styles = StyleSheet.create({
   card: {
     width: '100%',
-    borderRadius: ForestCampTheme.radius.xl,
+    borderRadius: KittyTheme.radius.xl,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
-    backgroundColor: ForestCampTheme.colors.card,
+    borderColor: KittyTheme.colors.border,
+    backgroundColor: KittyTheme.colors.card,
     padding: spacing.lg,
     alignSelf: 'center',
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   row: {
     flexDirection: 'row',
@@ -59,22 +59,22 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   image: {
-    borderRadius: ForestCampTheme.radius.md,
+    borderRadius: KittyTheme.radius.md,
   },
   textWrap: {
     flex: 1,
     gap: spacing.xs,
   },
   title: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 17,
-    lineHeight: 22,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 26,
+    color: KittyTheme.colors.title,
   },
   body: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 14,
     lineHeight: 20,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
   },
 });

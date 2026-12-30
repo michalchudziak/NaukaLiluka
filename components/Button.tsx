@@ -8,12 +8,12 @@ import {
 } from 'react-native';
 import { ThemedText } from '@/components/ThemedText';
 import {
-  ForestCampTheme,
-  forestCampShadow,
-  forestCampTypography,
-  getForestCampMetrics,
+  getKittyMetrics,
+  KittyTheme,
+  kittyShadow,
+  kittyTypography,
   spacing,
-} from '@/constants/ForestCampTheme';
+} from '@/constants/KittyTheme';
 
 interface ButtonProps {
   title: string;
@@ -24,7 +24,7 @@ interface ButtonProps {
 
 export function Button({ title, onPress, style, disabled = false }: ButtonProps) {
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
 
   return (
     <TouchableOpacity
@@ -57,16 +57,16 @@ export function Button({ title, onPress, style, disabled = false }: ButtonProps)
 const styles = StyleSheet.create({
   button: {
     flex: 1,
-    borderRadius: ForestCampTheme.radius.lg,
+    borderRadius: KittyTheme.radius.lg,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.primaryStrong,
+    borderColor: KittyTheme.colors.primaryStrong,
     justifyContent: 'center',
     alignItems: 'center',
     padding: spacing.xl,
     minHeight: 94,
     maxHeight: 152,
-    backgroundColor: ForestCampTheme.colors.primary,
-    ...forestCampShadow,
+    backgroundColor: KittyTheme.colors.primary,
+    ...kittyShadow,
   },
   buttonTablet: {
     minHeight: 112,
@@ -74,8 +74,8 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing['2xl'],
   },
   buttonDisabled: {
-    backgroundColor: ForestCampTheme.colors.borderStrong,
-    borderColor: ForestCampTheme.colors.borderStrong,
+    backgroundColor: KittyTheme.colors.borderStrong,
+    borderColor: KittyTheme.colors.borderStrong,
     opacity: 0.7,
   },
   buttonContent: {
@@ -84,18 +84,18 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   buttonText: {
-    ...forestCampTypography.heading,
-    color: '#ffffff',
+    ...kittyTypography.heading,
+    color: KittyTheme.colors.onPrimary,
     textAlign: 'center',
     fontSize: 24,
-    lineHeight: 30,
+    lineHeight: 36,
   },
   buttonTextTablet: {
     fontSize: 28,
-    lineHeight: 34,
+    lineHeight: 42,
   },
   buttonTextDisabled: {
-    color: '#eef3e8',
+    color: KittyTheme.colors.onPrimary,
   },
   icon: {
     marginTop: spacing.xxs,

@@ -15,7 +15,7 @@ This file is the source of truth for repo-local agent instructions. Any `CLAUDE.
 - `components/`: shared UI components.
 - `store/`: Zustand stores, hydration, and session logic.
 - `services/`: AsyncStorage, Supabase, and hybrid persistence.
-- `content/`: books, drawings, math, and other learning content.
+- `content/`: books, drawings, math, and other learning content. Story rules and the cast (Fela, Olek, Bronka) are in `prompts/book.md`; `npm test` checks them.
 - `i18n/`: translation config and locale files.
 
 ## Common Commands
@@ -33,14 +33,14 @@ npm run format
 
 ## Styling
 
-Use the design token system in `constants/ForestCampTheme.ts` for all UI values. Never hardcode raw numbers for spacing.
+Use the design token system in `constants/KittyTheme.ts` for all UI values. Never hardcode raw numbers for spacing.
 
-- **Spacing**: Use `spacing` tokens (`import { spacing } from '@/constants/ForestCampTheme'`) for all `padding*`, `margin*`, and `gap` values. Scale: `xxs`(2) `xs`(4) `sm`(8) `md`(12) `lg`(16) `xl`(20) `2xl`(24) `3xl`(32) `4xl`(40). Pick the closest token — do not introduce new ad-hoc values.
-- **Responsive spacing**: Use `getForestCampMetrics(width)` for values that should adapt to screen size (`screenPadding`, `sectionGap`, `cardPadding`).
-- **Colors**: Use `ForestCampTheme.colors.*`.
-- **Border radius**: Use `ForestCampTheme.radius.*` (`sm` `md` `lg` `xl`).
-- **Typography**: Use `forestCampTypography.*` (`display` `heading` `body` `mono`).
-- **Shadows**: Use `forestCampShadow` or `forestCampSoftShadow`.
+- **Spacing**: Use `spacing` tokens (`import { spacing } from '@/constants/KittyTheme'`) for all `padding*`, `margin*`, and `gap` values. Scale: `xxs`(2) `xs`(4) `sm`(8) `md`(12) `lg`(16) `xl`(20) `2xl`(24) `3xl`(32) `4xl`(40). Pick the closest token — do not introduce new ad-hoc values.
+- **Responsive spacing**: Use `getKittyMetrics(width)` for values that should adapt to screen size (`screenPadding`, `sectionGap`, `cardPadding`).
+- **Colors**: Use `KittyTheme.colors.*`.
+- **Border radius**: Use `KittyTheme.radius.*` (`sm` `md` `lg` `xl`).
+- **Typography**: Use `kittyTypography.*` (`display` `heading` `body` `mono`).
+- **Shadows**: Use `kittyShadow` or `kittySoftShadow`.
 - Raw numbers are acceptable for element-specific dimensions (icon sizes, progress bar heights), `borderWidth`, `fontSize`/`lineHeight`, and calculated alignment offsets.
 
 ## Working Rules

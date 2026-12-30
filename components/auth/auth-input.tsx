@@ -1,6 +1,6 @@
 import { StyleSheet, TextInput, View } from 'react-native';
 import { ThemedText } from '@/components/ThemedText';
-import { ForestCampTheme, forestCampTypography, spacing } from '@/constants/ForestCampTheme';
+import { KittyTheme, kittyTypography, spacing } from '@/constants/KittyTheme';
 
 export function AuthInput({
   label,
@@ -15,7 +15,7 @@ export function AuthInput({
       <ThemedText style={styles.label}>{label}</ThemedText>
       <TextInput
         {...props}
-        placeholderTextColor={ForestCampTheme.colors.textMuted}
+        placeholderTextColor={KittyTheme.colors.textMuted}
         style={[styles.input, error ? styles.inputError : undefined]}
       />
       {error ? (
@@ -32,31 +32,31 @@ const styles = StyleSheet.create({
     gap: spacing.sm,
   },
   label: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 16,
-    lineHeight: 20,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 24,
+    color: KittyTheme.colors.title,
   },
   input: {
     minHeight: 54,
-    borderRadius: ForestCampTheme.radius.md,
+    borderRadius: KittyTheme.radius.md,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
-    backgroundColor: ForestCampTheme.colors.cardMuted,
+    borderColor: KittyTheme.colors.border,
+    backgroundColor: KittyTheme.colors.cardMuted,
     paddingHorizontal: spacing.lg,
     paddingVertical: spacing.md,
-    color: ForestCampTheme.colors.text,
-    ...forestCampTypography.body,
+    color: KittyTheme.colors.text,
+    ...kittyTypography.body,
     fontSize: 16,
     lineHeight: 20,
   },
   inputError: {
-    borderColor: ForestCampTheme.colors.danger,
+    borderColor: KittyTheme.colors.danger,
   },
   errorText: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 13,
     lineHeight: 18,
-    color: ForestCampTheme.colors.danger,
+    color: KittyTheme.colors.danger,
   },
 });

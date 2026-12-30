@@ -5,7 +5,7 @@ export default [
     title: 'Zwierzęta',
     images: [
       {
-        image: require('./animals1/boar.png'),
+        image: require('./animals1/boar.jpg'),
         description: 'Dzik',
         facts: [
           'Dzik potrafi biegać z prędkością do 40 km/h, aby uciec przed drapieżnikami.',
@@ -21,7 +21,7 @@ export default [
         ],
       },
       {
-        image: require('./animals1/bull.png'),
+        image: require('./animals1/bull.jpg'),
         description: 'Byk',
         facts: [
           'Byk to dorosły samiec krowy, często używany w hodowli.',
@@ -37,7 +37,7 @@ export default [
         ],
       },
       {
-        image: require('./animals1/fox.png'),
+        image: require('./animals1/fox.jpg'),
         description: 'Lis',
         facts: [
           'Lis pospolity potrafi polować zarówno w dzień, jak i w nocy.',
@@ -53,7 +53,7 @@ export default [
         ],
       },
       {
-        image: require('./animals1/monkey.png'),
+        image: require('./animals1/monkey.jpg'),
         description: 'Małpa',
         facts: [
           'Małpy to ssaki naczelne, które żyją głównie w lasach tropikalnych.',
@@ -69,7 +69,7 @@ export default [
         ],
       },
       {
-        image: require('./animals1/mouse.png'),
+        image: require('./animals1/mouse.jpg'),
         description: 'Mysz',
         facts: [
           'Mysz domowa potrafi urodzić nawet 10 miotów w ciągu roku.',
@@ -85,7 +85,7 @@ export default [
         ],
       },
       {
-        image: require('./animals1/rhino.png'),
+        image: require('./animals1/rhino.jpg'),
         description: 'Nosorożec',
         facts: [
           'Nosorożce mają grubą, ale wrażliwą skórę o grubości do 5 centymetrów.',
@@ -101,7 +101,7 @@ export default [
         ],
       },
       {
-        image: require('./animals2/badger.png'),
+        image: require('./animals2/badger.jpg'),
         description: 'Borsuk',
         facts: [
           'Borsuk prowadzi nocny tryb życia i większość dnia spędza w norze.',
@@ -117,7 +117,7 @@ export default [
         ],
       },
       {
-        image: require('./animals2/frog.png'),
+        image: require('./animals2/frog.jpg'),
         description: 'Żaba',
         facts: [
           'Żaby oddychają przez płuca oraz wilgotną skórę.',
@@ -133,7 +133,7 @@ export default [
         ],
       },
       {
-        image: require('./animals2/hare.png'),
+        image: require('./animals2/hare.jpg'),
         description: 'Zając',
         facts: [
           'Zając szarak osiąga prędkość nawet 70 km/h podczas ucieczki.',
@@ -149,7 +149,7 @@ export default [
         ],
       },
       {
-        image: require('./animals2/horse.png'),
+        image: require('./animals2/horse.jpg'),
         description: 'Koń',
         facts: [
           'Koń ma bardzo rozwinięty zmysł równowagi, który pomaga w szybkim galopie.',
@@ -165,7 +165,7 @@ export default [
         ],
       },
       {
-        image: require('./animals2/polecat.png'),
+        image: require('./animals2/polecat.jpg'),
         description: 'Fretka',
         facts: [
           'Fretka domowa jest udomowioną formą tchórza europejskiego.',
@@ -181,7 +181,7 @@ export default [
         ],
       },
       {
-        image: require('./animals2/wolf.png'),
+        image: require('./animals2/wolf.jpg'),
         description: 'Wilk',
         facts: [
           'Wilki żyją w zorganizowanych watahach z wyraźną hierarchią.',
@@ -202,7 +202,7 @@ export default [
     title: 'Zwierzęta i Tropy 1',
     images: [
       {
-        image: require('./animals1/boar.png'),
+        image: require('./animals1/boar.jpg'),
         description: 'Dzik',
         facts: [
           'Dzik potrafi biegać z prędkością do 40 km/h, aby uciec przed drapieżnikami.',
@@ -234,7 +234,7 @@ export default [
         ],
       },
       {
-        image: require('./animals1/bull.png'),
+        image: require('./animals1/bull.jpg'),
         description: 'Byk',
         facts: [
           'Byk to dorosły samiec krowy, często używany w hodowli.',
@@ -266,7 +266,7 @@ export default [
         ],
       },
       {
-        image: require('./animals1/fox.png'),
+        image: require('./animals1/fox.jpg'),
         description: 'Lis',
         facts: [
           'Lis pospolity potrafi polować zarówno w dzień, jak i w nocy.',
@@ -298,7 +298,7 @@ export default [
         ],
       },
       {
-        image: require('./animals1/monkey.png'),
+        image: require('./animals1/monkey.jpg'),
         description: 'Małpa',
         facts: [
           'Małpy to ssaki naczelne, które żyją głównie w lasach tropikalnych.',
@@ -330,7 +330,7 @@ export default [
         ],
       },
       {
-        image: require('./animals1/mouse.png'),
+        image: require('./animals1/mouse.jpg'),
         description: 'Mysz',
         facts: [
           'Mysz domowa potrafi urodzić nawet 10 miotów w ciągu roku.',
@@ -362,7 +362,7 @@ export default [
         ],
       },
       {
-        image: require('./animals1/rhino.png'),
+        image: require('./animals1/rhino.jpg'),
         description: 'Nosorożec',
         facts: [
           'Nosorożce mają grubą, ale wrażliwą skórę o grubości do 5 centymetrów.',
@@ -399,7 +399,7 @@ export default [
     title: 'Zwierzęta i Tropy 2',
     images: [
       {
-        image: require('./animals2/badger.png'),
+        image: require('./animals2/badger.jpg'),
         description: 'Borsuk',
         facts: [
           'Borsuk prowadzi nocny tryb życia i większość dnia spędza w norze.',
@@ -431,7 +431,7 @@ export default [
         ],
       },
       {
-        image: require('./animals2/frog.png'),
+        image: require('./animals2/frog.jpg'),
         description: 'Żaba',
         facts: [
           'Żaby oddychają przez płuca oraz wilgotną skórę.',
@@ -463,7 +463,7 @@ export default [
         ],
       },
       {
-        image: require('./animals2/hare.png'),
+        image: require('./animals2/hare.jpg'),
         description: 'Zając',
         facts: [
           'Zając szarak osiąga prędkość nawet 70 km/h podczas ucieczki.',
@@ -495,7 +495,7 @@ export default [
         ],
       },
       {
-        image: require('./animals2/horse.png'),
+        image: require('./animals2/horse.jpg'),
         description: 'Koń',
         facts: [
           'Koń ma bardzo rozwinięty zmysł równowagi, który pomaga w szybkim galopie.',
@@ -527,7 +527,7 @@ export default [
         ],
       },
       {
-        image: require('./animals2/polecat.png'),
+        image: require('./animals2/polecat.jpg'),
         description: 'Fretka',
         facts: [
           'Fretka domowa jest udomowioną formą tchórza europejskiego.',
@@ -559,7 +559,7 @@ export default [
         ],
       },
       {
-        image: require('./animals2/wolf.png'),
+        image: require('./animals2/wolf.jpg'),
         description: 'Wilk',
         facts: [
           'Wilki żyją w zorganizowanych watahach z wyraźną hierarchią.',
@@ -596,7 +596,7 @@ export default [
     title: 'Owoce',
     images: [
       {
-        image: require('./fruits/apple.png'),
+        image: require('./fruits/apple.jpg'),
         description: 'Jabłko',
         facts: [
           'Jabłka zawierają pektyny, które wspierają pracę układu trawiennego.',
@@ -612,7 +612,7 @@ export default [
         ],
       },
       {
-        image: require('./fruits/banana.png'),
+        image: require('./fruits/banana.jpg'),
         description: 'Banan',
         facts: [
           'Banany dojrzewają szybciej w obecności innych owoców wydzielających etylen.',
@@ -628,7 +628,7 @@ export default [
         ],
       },
       {
-        image: require('./fruits/cherry.png'),
+        image: require('./fruits/cherry.jpg'),
         description: 'Wiśnia',
         facts: [
           'Wiśnie są bogate w antocyjany nadające im czerwony kolor.',
@@ -644,7 +644,7 @@ export default [
         ],
       },
       {
-        image: require('./fruits/grape.png'),
+        image: require('./fruits/grape.jpg'),
         description: 'Winogrono',
         facts: [
           'Winogrona rosną w gronach na pnączu zwanym winoroślą.',
@@ -660,7 +660,7 @@ export default [
         ],
       },
       {
-        image: require('./fruits/lemon.png'),
+        image: require('./fruits/lemon.jpg'),
         description: 'Cytryna',
         facts: [
           'Cytryny są bogate w witaminę C wzmacniającą odporność.',
@@ -676,7 +676,7 @@ export default [
         ],
       },
       {
-        image: require('./fruits/orange.png'),
+        image: require('./fruits/orange.jpg'),
         description: 'Pomarańcza',
         facts: [
           'Pomarańcze należą do rodziny cytrusów i są mieszańcami mandarynki i pomelo.',
@@ -692,7 +692,7 @@ export default [
         ],
       },
       {
-        image: require('./fruits/pear.png'),
+        image: require('./fruits/pear.jpg'),
         description: 'Gruszka',
         facts: [
           'Gruszki są miękkie i soczyste dzięki wysokiej zawartości wody.',
@@ -708,7 +708,7 @@ export default [
         ],
       },
       {
-        image: require('./fruits/pineapple.png'),
+        image: require('./fruits/pineapple.jpg'),
         description: 'Ananas',
         facts: [
           'Ananas jest owocem złożonym z wielu małych jagód zrośniętych razem.',
@@ -724,7 +724,7 @@ export default [
         ],
       },
       {
-        image: require('./fruits/strawberry.png'),
+        image: require('./fruits/strawberry.jpg'),
         description: 'Truskawka',
         facts: [
           'Truskawka to w botanice owoc pozorny, a jej pestki to orzeszki.',
@@ -740,7 +740,7 @@ export default [
         ],
       },
       {
-        image: require('./fruits/watermelon.png'),
+        image: require('./fruits/watermelon.jpg'),
         description: 'Arbuz',
         facts: [
           'Arbuz składa się w ponad 90% z wody, świetnie nawadnia organizm.',

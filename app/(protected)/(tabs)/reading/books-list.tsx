@@ -4,7 +4,7 @@ import { FlatList, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { BookListItem } from '@/components/BookListItem';
 import { GuideCard } from '@/components/GuideCard';
 import { ThemedView } from '@/components/ThemedView';
-import { ForestCampTheme, getForestCampMetrics, spacing } from '@/constants/ForestCampTheme';
+import { getKittyMetrics, KittyTheme, spacing } from '@/constants/KittyTheme';
 import { books } from '@/content/books';
 import { useBookListProgress, useBookStatus } from '@/hooks/useBooks';
 import { useAppSettings } from '@/hooks/useSettings';
@@ -12,7 +12,7 @@ import { useTranslation } from '@/hooks/useTranslation';
 import type { Book } from '@/types/book';
 
 // eslint-disable-next-line @typescript-eslint/no-require-imports
-const guideImage = require('@/assets/images/guides/book.png');
+const guideImage = require('@/assets/images/guides/book.jpg');
 
 function ListSeparator() {
   return <ThemedView style={styles.separator} />;
@@ -22,7 +22,7 @@ export default function BooksListScreen() {
   const router = useRouter();
   const { t } = useTranslation();
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
   const bookStatus = useBookStatus();
   const progressList = useBookListProgress();
   const settings = useAppSettings();
@@ -85,7 +85,7 @@ export default function BooksListScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: ForestCampTheme.colors.background,
+    backgroundColor: KittyTheme.colors.background,
   },
   headerContent: {
     gap: spacing.lg,

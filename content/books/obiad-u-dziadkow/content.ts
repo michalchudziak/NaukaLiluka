@@ -5,44 +5,44 @@ const obiadUDziadkow: Book = {
     title: 'Obiad u dziadków',
     pages: [
       {
-        sentences: ['Karol jedzie do dziadków.'],
-        image: require('./obiad-u-dziadkow-page-01.png'),
+        sentences: ['Dziś Fela jedzie do dziadków.'],
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['Karolcia jedzie do dziadków.'],
-        image: require('./obiad-u-dziadkow-page-02.png'),
+        sentences: ['Babcia gotuje zupę.'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['Babcia gotuje obiad.'],
-        image: require('./obiad-u-dziadkow-page-03.png'),
+        sentences: ['Dziadek kroi chleb.'],
+        image: require('./page-03.jpg'),
       },
       {
-        sentences: ['Dziadek gotuje zupę.'],
-        image: require('./obiad-u-dziadkow-page-04.png'),
+        sentences: ['Kto idzie do dziadków?'],
+        image: require('./page-04.jpg'),
       },
       {
-        sentences: ['Babcia jest szczęśliwa.'],
-        image: require('./obiad-u-dziadkow-page-05.png'),
+        sentences: ['To są Olek i Bronka.'],
+        image: require('./page-05.jpg'),
       },
       {
-        sentences: ['Mama jest szczęśliwa.'],
-        image: require('./obiad-u-dziadkow-page-06.png'),
+        sentences: ['Wszyscy jedzą zupę i chleb.'],
+        image: require('./page-06.jpg'),
       },
       {
-        sentences: ['Karolcia jest szczęśliwa.'],
-        image: require('./obiad-u-dziadkow-page-07.png'),
+        sentences: ['Dziadek siedzi i cicho śpi.'],
+        image: require('./page-07.jpg'),
       },
     ],
   },
   words: [
-    ['dziadków', 'Babcia', 'obiad'],
-    ['stole', 'zupę', 'Dziadek'],
-    ['pyszna', 'szczęśliwa', 'Wszyscy'],
+    ['dziadków', 'Babcia', 'gotuje'],
+    ['zupę', 'Dziadek', 'kroi'],
+    ['chleb', 'Wszyscy', 'jedzą'],
   ],
   sentences: [
-    ['Mama jedzie do dziadków.', 'Tata jedzie do dziadków.', 'Lora jedzie do dziadków.'],
-    ['Mama gotuje zupę.', 'Dziadek jest w domu.', 'Wszyscy siedzą w domu.'],
-    ['Karolcia jest szczęśliwa.', 'Wszyscy są w domu.', 'Lora jest szczęśliwa.'],
+    ['Babcia gotuje w domu.', 'Olek jedzie do dziadków.', 'Babcia ma kwiaty.'],
+    ['Mama gotuje zupę.', 'Dziadek czyta książkę.', 'Kto kroi marchewkę?'],
+    ['Babcia kroi chleb.', 'Wszyscy są w domu.', 'Wszyscy jedzą zupę.'],
   ],
 };
 

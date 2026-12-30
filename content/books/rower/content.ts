@@ -2,55 +2,43 @@ import type { Book } from '@/types/book';
 
 const rower: Book = {
   book: {
-    title: 'Rower w parku',
+    title: 'Rower',
     pages: [
       {
-        sentences: ['Dziś Karol ma rower.'],
-        image: require('./rower-page-01.png'),
+        sentences: ['Dziś Fela ma rower.'],
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['Tata ma kask i dzwonek.'],
-        image: require('./rower-page-02.png'),
+        sentences: ['Mama niesie czerwony kask.'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['Karol i Tata są w parku.'],
-        image: require('./rower-page-03.png'),
+        sentences: ['Fela uczy się jeździć.'],
+        image: require('./page-03.jpg'),
       },
       {
-        sentences: ['Karol pedałuje na ścieżce.'],
-        image: require('./rower-page-04.png'),
+        sentences: ['Tata biegnie i trzyma rower.'],
+        image: require('./page-04.jpg'),
       },
       {
-        sentences: ['Na zakręcie Tata hamuje.'],
-        image: require('./rower-page-05.png'),
+        sentences: ['Nagle Fela jedzie sama.'],
+        image: require('./page-05.jpg'),
       },
       {
-        sentences: ['Karol odpoczywa na moście.'],
-        image: require('./rower-page-06.png'),
-      },
-      {
-        sentences: ['Mama odpoczywa spokojnie w domu.'],
-        image: require('./rower-page-07.png'),
-      },
-      {
-        sentences: ['Potem Karol wraca do domu.'],
-        image: require('./rower-page-08.png'),
-      },
-      {
-        sentences: ['Wszyscy są w domu.'],
-        image: require('./rower-page-09.png'),
+        sentences: ['Wszyscy biją brawo.'],
+        image: require('./page-06.jpg'),
       },
     ],
   },
   words: [
-    ['rower', 'kask', 'dzwonek'],
-    ['ścieżce', 'pedałuje', 'hamuje'],
-    ['moście', 'zakręcie', 'spokojnie'],
+    ['rower', 'czerwony', 'kask'],
+    ['uczy', 'jeździć', 'trzyma'],
+    ['sama', 'biją', 'brawo'],
   ],
   sentences: [
-    ['Kto ma rower?', 'Karolcia ma kask.', 'Tata ma dzwonek.'],
-    ['Tata pedałuje na ścieżce.', 'Karol hamuje na ścieżce.', 'Kto hamuje na ścieżce?'],
-    ['Tata odpoczywa na moście.', 'Mama odpoczywa spokojnie.', 'Kto hamuje na zakręcie?'],
+    ['Olek ma rower.', 'Gdzie jest kask?', 'Bronka kupuje czerwony rower.'],
+    ['Dziadek trzyma parasol.', 'Olek uczy się jeździć.', 'Kto trzyma rower?'],
+    ['Bronka sama niesie kosz.', 'Mama i tata biją brawo.', 'Fela sama czyta książkę.'],
   ],
 };
 

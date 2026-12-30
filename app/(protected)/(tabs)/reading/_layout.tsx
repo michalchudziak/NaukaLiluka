@@ -1,6 +1,6 @@
 import { Stack } from 'expo-router';
 import { ThemedTitle } from '@/components/ThemedTitle';
-import { ForestCampTheme } from '@/constants/ForestCampTheme';
+import { KittyTheme } from '@/constants/KittyTheme';
 import { useTranslation } from '@/hooks/useTranslation';
 
 export default function ReadingLayout() {
@@ -10,10 +10,10 @@ export default function ReadingLayout() {
     <Stack
       screenOptions={{
         headerShadowVisible: false,
-        headerStyle: { backgroundColor: ForestCampTheme.colors.background },
+        headerStyle: { backgroundColor: KittyTheme.colors.background },
         headerTitleAlign: 'center',
         headerBackButtonDisplayMode: 'minimal',
-        headerTintColor: ForestCampTheme.colors.primaryStrong,
+        headerTintColor: KittyTheme.colors.primaryStrong,
         headerTitle: ({ children }) => <ThemedTitle>{children}</ThemedTitle>,
       }}
     >

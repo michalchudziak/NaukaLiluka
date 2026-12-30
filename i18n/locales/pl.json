@@ -31,7 +31,7 @@
     "passwordPlaceholder": "Wpisz hasło",
     "confirmPasswordLabel": "Powtórz hasło",
     "confirmPasswordPlaceholder": "Powtórz hasło",
-    "signInTitle": "Zaloguj się",
+    "signInTitle": "Fela już czeka!",
     "signInDescription": "Wejdź na swoje konto, aby wczytać ustawienia i postępy przypisane do użytkownika.",
     "signUpTitle": "Załóż konto",
     "signUpDescription": "Utwórz nowe konto, żeby każdy użytkownik miał własne dane w Convex.",
@@ -85,7 +85,7 @@
     "selectColor": "Wybierz kolor",
     "wordsTrack": "Słowa",
     "sentencesTrack": "Zdania",
-    "guideTitle": "Jak korzystać?",
+    "guideTitle": "Czytamy z Felą",
     "guideBody": "Wybierz ścieżkę i czytaj dziecku to, co widzisz na ekranie. Książki prowadzą przez trening i gotowe lektury, a Bez powtórzeń pokazuje nowe słowa i zdania."
   },
   "noRep": {
@@ -93,7 +93,7 @@
     "sentences": "Zdania",
     "title": "Ścieżka bez powtórzeń",
     "back": "Wróć",
-    "guideTitle": "Jak to działa?",
+    "guideTitle": "Nowe słowa z Felą",
     "guideBody": "Prezentuj dziecku słowa i zdania wyświetlone na ekranie. Dziecko powinno widzieć ekran oraz Twoje usta podczas czytania. Liczbę prezentowanych słów i zdań możesz zmienić w ustawieniach. Ukończenie obu bloków — Słowa i Zdania — zalicza tę ścieżkę na dany dzień.",
     "knownWordsCount": "{{count}} z {{total}} znanych słów",
     "knownSentencesCount": "{{count}} z {{total}} znanych zdań",
@@ -125,7 +125,10 @@
   "booksList": {
     "title": "Lista książek",
     "back": "Wróć",
-    "guideTitle": "Odblokowywanie książek",
+    "pages": "Strony: {{count}}",
+    "wordSets": "Zestawy słów: {{count}}",
+    "sentenceSets": "Zestawy zdań: {{count}}",
+    "guideTitle": "Biblioteczka Feli",
     "guideBody": "Książki odblokowują się po kolei. Ukończ wszystkie zestawy słów i zdań z bieżącej książki w codziennym treningu, aby odblokować następną. Ukończone książki możesz czytać dziecku w dowolnym momencie."
   },
   "settings": {
@@ -236,14 +239,14 @@
   "drawings": {
     "totalToday": "Sesja dzisiaj: {{count}}/1",
     "presentedToday": "Zaliczone dzisiaj: {{count}} razy",
-    "guideTitle": "Jak to działa?",
+    "guideTitle": "Fela pokazuje świat",
     "guideBody": "Pokazuj dziecku obrazki i czytaj je na głos. W ustawieniach możesz włączyć ledwo widoczne ciekawostki. Przytrzymaj palec na ekranie, aby zatrzymać obrazek."
   },
   "myDay": {
-    "title": "Dziejsze rutyny",
+    "title": "Dzisiejsze zadania",
     "dashboardTitle": "Mój dzień",
-    "nextStep": "Następny krok: {{title}}",
-    "allDone": "Super! Wszystkie kroki na dziś są gotowe.",
+    "nextStep": "Fela czeka! Następny krok: {{title}}",
+    "allDone": "Hurra! Fela skacze z radości, wszystko na dziś gotowe.",
     "completedLabel": "Ukończone",
     "remainingLabel": "Pozostało",
     "currentStageLabel": "Etap",
@@ -267,20 +270,20 @@
   },
   "onboarding": {
     "step1": {
-      "title": "Witaj w NaukaLiluka!",
-      "description": "Codzienna nauka metodą Glenna Domana w zaledwie kilka minut."
+      "title": "Cześć, tu Fela!",
+      "description": "Razem z Olkiem i Bronką zapraszam do NaukaLiluka. Uczymy się metodą Glenna Domana, kilka minut dziennie."
     },
     "step2": {
-      "title": "Czytanie całowyrazowe",
-      "description": "Twoje dziecko pokocha czytanie. Wystarczą 2 minuty dziennie."
+      "title": "Czytamy całe słowa",
+      "description": "Mama pokazuje, Fela patrzy i zapamiętuje. Wystarczą 2 minuty dziennie."
     },
     "step3": {
-      "title": "Matematyka przez odkrywanie",
-      "description": "Buduj myślenie matematyczne od pierwszych dni życia."
+      "title": "Liczymy kropki",
+      "description": "Fela najpierw ogląda kropki, a potem poznaje liczby i równania."
     },
     "step4": {
-      "title": "Wiedza o świecie",
-      "description": "Rozwijaj pamięć fotograficzną i ciekawość dziecka."
+      "title": "Poznajemy świat",
+      "description": "Obrazki i ciekawostki ćwiczą pamięć i budzą ciekawość."
     },
     "next": "Dalej",
     "skip": "Pomiń",
@@ -311,7 +314,7 @@
     "numberSets": "Liczby",
     "title": "Matematyka",
     "back": "Wróć",
-    "guideTitle": "Jak korzystać z matematyki?",
+    "guideTitle": "Liczymy z Felą i Olkiem",
     "guideBody": "Najpierw codziennie pracujecie z liczbami i zbiorami. Po ukończeniu tego etapu przechodzicie do równań. Każdy ekran prowadzi przez dwa krótkie bloki, które zaliczają dzień.",
     "sets": {
       "title": "Liczby",
@@ -334,5 +337,9 @@
       "guideBody": "Po etapie liczb przechodzicie do równań. W zależności od dnia pojawiają się same równania albo krótka rozgrzewka z podliczaniem. Ukończenie obu sesji przygotowuje kolejny dzień lub kategorię.",
       "dayTitle": "Dzień {{day}}"
     }
+  },
+  "notFound": {
+    "title": "Fela nie zna tej strony.",
+    "home": "Wróć do początku"
   }
 }

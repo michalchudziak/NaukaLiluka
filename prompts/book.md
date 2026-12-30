@@ -10,6 +10,12 @@ All the words, sentences and books should be in polish.
 
 While creating a book you should start from creating the book part. 
 
+The books are set in our own original world. Main cast (see prompts/images/cast.png):
+- Fela: a small calico kitten girl, the main character.
+- Olek: a hedgehog boy, Fela's friend.
+- Bronka: a bunny girl, Fela's friend.
+- mama, tata, Babcia, Dziadek: Fela's cat family.
+
 Rules for creating books:
 - To construct a book can use the words from previous books + up to 9 new words.
 - The story should follow some theme. I will provide the theme for the next book later in this prompt.
@@ -19,6 +25,7 @@ Rules for creating books:
 - The complexity of the book, including number of sentences per book page will be defined later in this prompt.
 - Every sentence in book should be Polish sentence respecting Polish grammar.
 - On the SIMPLE complexity level we should still present one dominant pattern, but sentences must stay varied and story-driven (not almost identical clones). 
+- Keep BOOK_METADATA in convex/lib/bookContent.ts in sync and run `npm test`, which checks these rules.
 
 All the words used in the book should be included in the "words" section. 
 - After generating a new book, append all new words from this book (all 3 triplets / 9 words) to "Words known from previous books" in BOOK INFO, keeping exact casing and inflection.
@@ -38,18 +45,18 @@ Rules for creating sentences:
 - Each sentence in book.pages should move the story forward.
 - Every sentence must sound natural to a native Polish speaker. Use natural Polish word order, especially with time and adverbs.
 - Prefer natural order like: "Wczoraj byłaś bardzo miła." instead of "Byłaś bardzo miła wczoraj."
-- Prefer natural order like: "Karolcia głośno się śmieje." instead of "Karolcia śmieje się głośno."
+- Prefer natural order like: "Bronka głośno się śmieje." instead of "Bronka śmieje się głośno."
 - In the current book sentences, you can only use words from the same or previous triplet, for example:
     From the previous book we know following words:
-        ["brudna", "jest", "Karol"],
-        ["Lora", "mama", "Gdzie"],
-        ["To", "tata", "Karolcia"]
+        ["brudna", "jest", "Olek"],
+        ["Fela", "mama", "Gdzie"],
+        ["To", "tata", "Bronka"]
     We have following words:
         ["Kto", "ma", "psa"], ["kota", "chce", "pięknego"], ["buty", "lody", "On"]
     The correct sentences examples are:
-        ["Kto ma psa?", "Karol ma psa.", "Karolcia ma psa."],
-        ["Kto chce psa?", "Karol chce kota.", "Karolcia ma pięknego kota."],
-        ["Kto ma buty?", "Karolcia ma psa.", "On chce lody."]
+        ["Kto ma psa?", "Olek ma psa.", "Bronka ma psa."],
+        ["Kto chce psa?", "Olek chce kota.", "Bronka ma pięknego kota."],
+        ["Kto ma buty?", "Bronka ma psa.", "On chce lody."]
 - Sentences need to be unique form sentences used in the current book. Repetitions are not allowed. This means that if sentence is used in book.pages.sentences it cant be included in this sentence pool.
 - Every sentence should be Polish sentence respecting Polish grammar.
 
@@ -63,12 +70,12 @@ const rodzina: Book = {
         pages: [
             {
                 sentences: [
-                    "To jest Karol."
+                    "To jest Olek."
                 ],
             },
             {
                 sentences: [
-                    "To jest Karolcia."
+                    "To jest Bronka."
                 ],
             },
             {
@@ -83,20 +90,20 @@ const rodzina: Book = {
             },
             {
                 sentences: [
-                    "To jest Lora."
+                    "To jest Fela."
                 ],
             }
         ]
     },
     words: [
-        ["brudna", "jest", "Karol"],
-        ["Lora", "mama", "Gdzie"],
-        ["To", "tata", "Karolcia"]
+        ["brudna", "jest", "Olek"],
+        ["Fela", "mama", "Gdzie"],
+        ["To", "tata", "Bronka"]
     ],
     sentences: [
         [],
-        ["Gdzie jest mama?", "Gdzie jest Karol?", "Gdzie jest Lora?"],
-        ["Karolcia jest brudna.", "Lora jest brudna.", "Gdzie jest tata?"]
+        ["Gdzie jest mama?", "Gdzie jest Olek?", "Gdzie jest Fela?"],
+        ["Bronka jest brudna.", "Fela jest brudna.", "Gdzie jest tata?"]
     ]
 };
 
@@ -106,53 +113,53 @@ export default rodzina;
 BOOK INFO:
 Complexity level: SIMPLE
 Number of sentences per page in book: 1
-Theme: Zoo
+Theme: <temat kolejnej książki>
 Words known from previous books:
-["brudna", "jest", "Karol"],
-["Lora", "mama", "Gdzie"],
-["To", "tata", "Karolcia"],
+["To", "jest", "Fela"],
+["Gdzie", "mama", "tata"],
+["Tu", "są", "i"],
 ["w", "domu", "siedzi"],
-["Mama", "kanapie", "pracuje"],
-["Tata", "czyta", "książkę"],
-["podlewa", "kwiaty", "trawę"],
-["drzewo", "krzaki", "warzywa"],
-["ogrodzie", "rosną", "piękne"],
+["Mama", "czyta", "książkę"],
+["Olek", "Bronka", "słucha"],
+["Tata", "podlewa", "kwiaty"],
+["ogrodzie", "rosną", "też"],
+["Kto", "je", "marchewkę"],
 ["idzie", "do", "lasu"],
-["biega", "lesie", "śpiewa"],
-["skacze", "odpoczywa", "wraca"],
-["Wakacje", "są", "długie"],
-["słoneczne", "wesołe", "ciepłe"],
-["spokojne", "udane", "beztroskie"],
-["zoo", "widzi", "też"],
-["małpę", "banana", "je"],
-["słonia", "lwa", "zwierzęta"],
-["dziadków", "Babcia", "obiad"],
-["stole", "zupę", "Dziadek"],
-["pyszna", "szczęśliwa", "Wszyscy"],
-["sklepie", "kupuje", "chleb"],
-["mleko", "napój", "słodycze"],
-["sklep", "i", "razem"],
-['bawi', 'się', 'na'],
-['placu', 'huśtawce', 'zjeżdżalni'],
-['piaskownicy', 'zabawa', 'ciekawa'],
-['gotuje', 'kuchni', 'pomaga'],
-['talerz', 'łyżka', 'obiad'],
-['smaczny', 'ciepły', 'Kto'],
-['urodziny', 'Karola', 'prezent'],
-['ma', 'pięć', 'lat'],
-['Dziś', 'Ile', 'dla'],
-['parku', 'pies', 'biegnie'],
-['szybko', 'wesoło', 'ławce'],
-['potem', 'karmi', 'ptaki'],
-['deszcz', 'pada', 'parasol'],
-['kalosze', 'kałuże', 'mokre'],
-['chmury', 'ciemne', 'suszy'],
-['tańczy', 'śmieje', 'głośno'],
-['muzykę', 'gra', 'cicho'],
-['zmęczony', 'zmęczona', 'zasypia'],
-['piknik', 'kocu', 'kosz'],
-['jabłko', 'sok', 'truskawki'],
-['słońce', 'świeci', 'smakuje'],
-['rower', 'kask', 'dzwonek'],
-['ścieżce', 'pedałuje', 'hamuje'],
-['moście', 'zakręcie', 'spokojnie'],
+["lesie", "zbiera", "grzyby"],
+["śpi", "cicho", "wraca"],
+["Dziś", "jedzie", "nad"],
+["morze", "piasek", "ciepły"],
+["buduje", "duży", "zamek"],
+["zoo", "widzi", "słonia"],
+["ma", "banana", "małpa"],
+["Lew", "głośno", "ryczy"],
+["dziadków", "Babcia", "gotuje"],
+["zupę", "Dziadek", "kroi"],
+["chleb", "Wszyscy", "jedzą"],
+["sklepie", "kupuje", "mleko"],
+["jabłka", "słodkie", "kosz"],
+["płaci", "niesie", "razem"],
+["bawi", "się", "na"],
+["placu", "huśtawce", "zjeżdżalni"],
+["piaskownicy", "płacze", "śmieje"],
+["kuchni", "piecze", "ciasto"],
+["pomaga", "miesza", "mąkę"],
+["brudna", "czysta", "smaczne"],
+["urodziny", "Feli", "prezent"],
+["dla", "cztery", "lata"],
+["zdmuchuje", "świeczki", "wesołe"],
+["parku", "karmi", "kaczki"],
+["Nagle", "wiatr", "zabiera"],
+["czapkę", "biegnie", "szybko"],
+["pada", "deszcz", "parasol"],
+["kalosze", "kałuże", "skacze"],
+["mokra", "suszy", "piją"],
+["gra", "bębnie", "tańczy"],
+["śpiewa", "trąbce", "koncert"],
+["zmęczona", "zasypia", "łóżku"],
+["piknik", "kocu", "słońce"],
+["świeci", "kanapki", "sok"],
+["mrówki", "małe", "mają"],
+["rower", "czerwony", "kask"],
+["uczy", "jeździć", "trzyma"],
+["sama", "biją", "brawo"],

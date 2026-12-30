@@ -5,48 +5,48 @@ const park: Book = {
     title: 'Spacer w parku',
     pages: [
       {
-        sentences: ['Dziś Karol idzie do parku.'],
-        image: require('./park-page-01.png'),
+        sentences: ['Dziadek i Fela są w parku.'],
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['W parku pies szybko biegnie.'],
-        image: require('./park-page-02.png'),
+        sentences: ['Fela karmi kaczki.'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['Karol karmi ptaki w parku.'],
-        image: require('./park-page-03.png'),
+        sentences: ['Dziadek siedzi i czyta książkę.'],
+        image: require('./page-03.jpg'),
       },
       {
-        sentences: ['Karolcia też wesoło biega na placu.'],
-        image: require('./park-page-04.png'),
+        sentences: ['Nagle wiatr zabiera czapkę.'],
+        image: require('./page-04.jpg'),
       },
       {
-        sentences: ['Mama odpoczywa na ławce.'],
-        image: require('./park-page-05.png'),
+        sentences: ['Fela szybko biegnie.'],
+        image: require('./page-05.jpg'),
       },
       {
-        sentences: ['Tata siedzi na ławce i czyta książkę.'],
-        image: require('./park-page-06.png'),
+        sentences: ['Kto ma czapkę?'],
+        image: require('./page-06.jpg'),
       },
       {
-        sentences: ['Potem Lora wraca do domu.'],
-        image: require('./park-page-07.png'),
+        sentences: ['Olek niesie czapkę.'],
+        image: require('./page-07.jpg'),
+      },
+      {
+        sentences: ['Dziadek głośno się śmieje.'],
+        image: require('./page-08.jpg'),
       },
     ],
   },
   words: [
-    ['parku', 'pies', 'biegnie'],
-    ['szybko', 'wesoło', 'ławce'],
-    ['potem', 'karmi', 'ptaki'],
+    ['parku', 'karmi', 'kaczki'],
+    ['Nagle', 'wiatr', 'zabiera'],
+    ['czapkę', 'biegnie', 'szybko'],
   ],
   sentences: [
-    ['Kto idzie do parku?', 'Karol idzie do parku.', 'Pies biegnie w lesie.'],
-    ['Lora szybko biegnie na placu.', 'Karolcia wesoło biega w parku.', 'Tata siedzi na ławce.'],
-    [
-      'Kto karmi ptaki w parku?',
-      'Potem mama wraca do domu.',
-      'Lora szybko biegnie, potem odpoczywa.',
-    ],
+    ['Bronka jest w parku.', 'Kto karmi kaczki?', 'Gdzie są kaczki?'],
+    ['Dziś wiatr jest ciepły.', 'Nagle Fela głośno płacze.', 'Kto zabiera prezent?'],
+    ['Olek szybko biegnie do domu.', 'Tata kupuje czapkę.', 'Nagle Bronka szybko biegnie.'],
   ],
 };
 

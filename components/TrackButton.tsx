@@ -1,4 +1,4 @@
-import { ForestCampTheme } from '@/constants/ForestCampTheme';
+import { KittyTheme } from '@/constants/KittyTheme';
 import { Button } from './Button';
 
 interface TrackButtonProps {
@@ -8,10 +8,10 @@ interface TrackButtonProps {
 }
 
 export function TrackButton({ title, isCompleted = false, onPress }: TrackButtonProps) {
-  const buttonColor = isCompleted ? ForestCampTheme.colors.success : ForestCampTheme.colors.primary;
+  const buttonColor = isCompleted ? KittyTheme.colors.success : KittyTheme.colors.primary;
   const buttonBorderColor = isCompleted
-    ? ForestCampTheme.colors.borderStrong
-    : ForestCampTheme.colors.primaryStrong;
+    ? KittyTheme.colors.borderStrong
+    : KittyTheme.colors.primaryStrong;
 
   return (
     <Button

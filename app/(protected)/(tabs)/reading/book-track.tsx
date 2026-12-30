@@ -4,21 +4,16 @@ import { ScrollView, StyleSheet, useWindowDimensions } from 'react-native';
 import { GuideCard } from '@/components/GuideCard';
 import { StateActionRow } from '@/components/StateActionRow';
 import { ThemedView } from '@/components/ThemedView';
-import {
-  ForestCampTheme,
-  forestCampSoftShadow,
-  getForestCampMetrics,
-  spacing,
-} from '@/constants/ForestCampTheme';
+import { getKittyMetrics, KittyTheme, kittySoftShadow, spacing } from '@/constants/KittyTheme';
 import { useBookStatus } from '@/hooks/useBooks';
 import { useTranslation } from '@/hooks/useTranslation';
 
 // eslint-disable-next-line @typescript-eslint/no-require-imports
-const guideImage = require('@/assets/images/guides/book.png');
+const guideImage = require('@/assets/images/guides/book.jpg');
 
 export default function BookTrackScreen() {
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
   const { t } = useTranslation();
   const router = useRouter();
   const tabBarHeight = useBottomTabBarHeight();
@@ -94,7 +89,7 @@ export default function BookTrackScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: ForestCampTheme.colors.background,
+    backgroundColor: KittyTheme.colors.background,
   },
   scrollContent: {
     flexGrow: 1,
@@ -104,13 +99,13 @@ const styles = StyleSheet.create({
   },
   actionsCard: {
     width: '100%',
-    borderRadius: ForestCampTheme.radius.xl,
+    borderRadius: KittyTheme.radius.xl,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
-    backgroundColor: ForestCampTheme.colors.card,
+    borderColor: KittyTheme.colors.border,
+    backgroundColor: KittyTheme.colors.card,
     padding: spacing.lg,
     gap: spacing.md,
     alignSelf: 'center',
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
 });

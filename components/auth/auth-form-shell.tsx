@@ -1,5 +1,6 @@
 import { Link } from 'expo-router';
 import {
+  Image,
   KeyboardAvoidingView,
   ScrollView,
   StyleSheet,
@@ -9,12 +10,14 @@ import {
 } from 'react-native';
 import { ThemedText } from '@/components/ThemedText';
 import {
-  ForestCampTheme,
-  forestCampSoftShadow,
-  forestCampTypography,
-  getForestCampMetrics,
+  getKittyMetrics,
+  KittyTheme,
+  kittySoftShadow,
+  kittyTypography,
   spacing,
-} from '@/constants/ForestCampTheme';
+} from '@/constants/KittyTheme';
+
+const mascot = require('@/assets/images/mascot/group.png');
 
 export function AuthFormShell({
   title,
@@ -32,7 +35,7 @@ export function AuthFormShell({
   switchLabel: string;
 }) {
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
 
   return (
     <KeyboardAvoidingView
@@ -52,6 +55,7 @@ export function AuthFormShell({
       >
         <View style={[styles.card, metrics.isTablet && styles.cardTablet]}>
           <View style={styles.header}>
+            <Image source={mascot} style={styles.mascot} resizeMode="contain" accessible={false} />
             <ThemedText style={[styles.title, metrics.isTablet && styles.titleTablet]}>
               {title}
             </ThemedText>
@@ -77,7 +81,7 @@ export function AuthFormShell({
 const styles = StyleSheet.create({
   keyboard: {
     flex: 1,
-    backgroundColor: ForestCampTheme.colors.background,
+    backgroundColor: KittyTheme.colors.background,
   },
   scrollContent: {
     flexGrow: 1,
@@ -88,12 +92,12 @@ const styles = StyleSheet.create({
     maxWidth: 520,
     alignSelf: 'center',
     gap: spacing['2xl'],
-    borderRadius: ForestCampTheme.radius.xl,
+    borderRadius: KittyTheme.radius.xl,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
-    backgroundColor: ForestCampTheme.colors.card,
+    borderColor: KittyTheme.colors.border,
+    backgroundColor: KittyTheme.colors.card,
     padding: spacing['2xl'],
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   cardTablet: {
     padding: spacing['3xl'],
@@ -101,23 +105,27 @@ const styles = StyleSheet.create({
   header: {
     gap: spacing.md,
   },
+  mascot: {
+    width: '100%',
+    height: 150,
+  },
   title: {
-    ...forestCampTypography.display,
+    ...kittyTypography.display,
     fontSize: 32,
-    lineHeight: 36,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 48,
+    color: KittyTheme.colors.title,
     textAlign: 'center',
   },
   titleTablet: {
     fontSize: 40,
-    lineHeight: 44,
+    lineHeight: 60,
   },
   description: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 16,
     lineHeight: 24,
     textAlign: 'center',
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
   },
   form: {
     gap: spacing.lg,
@@ -127,16 +135,16 @@ const styles = StyleSheet.create({
     gap: spacing.sm,
   },
   footerText: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 15,
     lineHeight: 20,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
     textAlign: 'center',
   },
   footerLink: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 16,
-    lineHeight: 20,
-    color: ForestCampTheme.colors.primaryStrong,
+    lineHeight: 24,
+    color: KittyTheme.colors.primaryStrong,
   },
 });

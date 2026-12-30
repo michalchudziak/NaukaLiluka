@@ -5,12 +5,12 @@ import { SwitchSetting } from '@/components/settings/SwitchSetting';
 import { ThemedText } from '@/components/ThemedText';
 import { ThemedView } from '@/components/ThemedView';
 import {
-  ForestCampTheme,
-  forestCampSoftShadow,
-  forestCampTypography,
-  getForestCampMetrics,
+  getKittyMetrics,
+  KittyTheme,
+  kittySoftShadow,
+  kittyTypography,
   spacing,
-} from '@/constants/ForestCampTheme';
+} from '@/constants/KittyTheme';
 import { useAppSettings, useSettingsActions } from '@/hooks/useSettings';
 import { useTranslation } from '@/hooks/useTranslation';
 
@@ -18,7 +18,7 @@ export default function DrawingsSettingsScreen() {
   const { t } = useTranslation();
   const tabBarHeight = useBottomTabBarHeight();
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
   const { drawings } = useAppSettings();
   const {
     updateDrawingsShowCaptions,
@@ -93,7 +93,7 @@ export default function DrawingsSettingsScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: ForestCampTheme.colors.background,
+    backgroundColor: KittyTheme.colors.background,
   },
   scrollView: {
     flex: 1,
@@ -108,24 +108,24 @@ const styles = StyleSheet.create({
     marginTop: spacing.md,
   },
   sectionDescription: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 14,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
     marginHorizontal: spacing.md,
     marginBottom: spacing.lg,
     lineHeight: 20,
   },
   settingsContent: {
-    backgroundColor: ForestCampTheme.colors.card,
+    backgroundColor: KittyTheme.colors.card,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
-    borderRadius: ForestCampTheme.radius.lg,
+    borderColor: KittyTheme.colors.border,
+    borderRadius: KittyTheme.radius.lg,
     overflow: 'hidden',
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   separator: {
     height: 1,
-    backgroundColor: '#dbe8cf',
+    backgroundColor: KittyTheme.colors.border,
     marginLeft: 16,
   },
 });

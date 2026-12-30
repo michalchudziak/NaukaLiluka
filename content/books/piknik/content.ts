@@ -2,59 +2,47 @@ import type { Book } from '@/types/book';
 
 const piknik: Book = {
   book: {
-    title: 'Piknik w parku',
+    title: 'Piknik',
     pages: [
       {
-        sentences: ['Dziś Wszyscy są w parku.'],
-        image: require('./piknik-page-01.png'),
+        sentences: ['Dziś świeci słońce.'],
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['To jest piknik w parku.'],
-        image: require('./piknik-page-02.png'),
+        sentences: ['Tata niesie duży kosz.'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['Mama odpoczywa na kocu.'],
-        image: require('./piknik-page-03.png'),
+        sentences: ['Fela siedzi na kocu.'],
+        image: require('./page-03.jpg'),
       },
       {
-        sentences: ['Tata ma kosz i sok.'],
-        image: require('./piknik-page-04.png'),
+        sentences: ['Olek ma kanapki i sok.'],
+        image: require('./page-04.jpg'),
       },
       {
-        sentences: ['Karol ma jabłko.'],
-        image: require('./piknik-page-05.png'),
+        sentences: ['Gdzie są kanapki?'],
+        image: require('./page-05.jpg'),
       },
       {
-        sentences: ['Karolcia ma truskawki.'],
-        image: require('./piknik-page-06.png'),
+        sentences: ['Fela widzi małe mrówki.'],
+        image: require('./page-06.jpg'),
       },
       {
-        sentences: ['Lora też odpoczywa na kocu.'],
-        image: require('./piknik-page-07.png'),
-      },
-      {
-        sentences: ['Dziś słońce świeci.'],
-        image: require('./piknik-page-08.png'),
-      },
-      {
-        sentences: ['Jabłko też smakuje.'],
-        image: require('./piknik-page-09.png'),
-      },
-      {
-        sentences: ['Wszyscy są w domu.'],
-        image: require('./piknik-page-10.png'),
+        sentences: ['Dziś mrówki też mają piknik.'],
+        image: require('./page-07.jpg'),
       },
     ],
   },
   words: [
-    ['piknik', 'kocu', 'kosz'],
-    ['jabłko', 'sok', 'truskawki'],
-    ['słońce', 'świeci', 'smakuje'],
+    ['piknik', 'kocu', 'słońce'],
+    ['świeci', 'kanapki', 'sok'],
+    ['mrówki', 'małe', 'mają'],
   ],
   sentences: [
-    ['Gdzie jest piknik?', 'Mama siedzi na kocu.', 'Tata ma kosz.'],
-    ['Karol ma sok.', 'Karolcia ma jabłko.', 'Kto ma truskawki?'],
-    ['Dziś słońce świeci w parku.', 'Sok też smakuje w parku.', 'Karol też ma truskawki.'],
+    ['Gdzie jest piknik?', 'Bronka śpi na kocu.', 'Fela widzi słońce.'],
+    ['Mama ma kanapki.', 'Kto kupuje sok?', 'Dziś słońce świeci w parku.'],
+    ['Gdzie są mrówki?', 'Olek i Bronka mają sok.', 'Tu są małe kwiaty.'],
   ],
 };
 

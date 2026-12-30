@@ -8,12 +8,12 @@ import { StateActionRow } from '@/components/StateActionRow';
 import { ThemedText } from '@/components/ThemedText';
 import { ThemedView } from '@/components/ThemedView';
 import {
-  ForestCampTheme,
-  forestCampSoftShadow,
-  forestCampTypography,
-  getForestCampMetrics,
+  getKittyMetrics,
+  KittyTheme,
+  kittySoftShadow,
+  kittyTypography,
   spacing,
-} from '@/constants/ForestCampTheme';
+} from '@/constants/KittyTheme';
 import { WordColors } from '@/constants/WordColors';
 import { useBookDailyContent } from '@/hooks/useBooks';
 import { usePresentationLaunch } from '@/hooks/usePresentationLaunch';
@@ -23,13 +23,13 @@ import { getBookRoutineId } from '@/shared/dailyCommitment';
 import { serializeCompletion } from '@/shared/presentation';
 
 // eslint-disable-next-line @typescript-eslint/no-require-imports
-const guideImage = require('@/assets/images/guides/book.png');
+const guideImage = require('@/assets/images/guides/book.jpg');
 
 export default function BooksDailyScreen() {
   const { t } = useTranslation();
   const tabBarHeight = useBottomTabBarHeight();
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
   const router = useRouter();
   const [selectedColor, setSelectedColor] = useState(WordColors[0].hex);
   const dailyPlan = useBookDailyContent();
@@ -167,7 +167,7 @@ export default function BooksDailyScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: ForestCampTheme.colors.background,
+    backgroundColor: KittyTheme.colors.background,
   },
   scrollContent: {
     flexGrow: 1,
@@ -185,26 +185,27 @@ const styles = StyleSheet.create({
   },
   sessionRow: {
     gap: spacing.md,
-    borderRadius: ForestCampTheme.radius.lg,
-    backgroundColor: ForestCampTheme.colors.card,
+    borderRadius: KittyTheme.radius.lg,
+    backgroundColor: KittyTheme.colors.card,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
+    borderColor: KittyTheme.colors.border,
     padding: spacing.lg,
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   sessionLabel: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 20,
-    lineHeight: 24,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 30,
+    color: KittyTheme.colors.title,
   },
   actionsContainer: {
     gap: spacing.md,
   },
   noContentText: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 18,
-    color: ForestCampTheme.colors.textMuted,
+    lineHeight: 27,
+    color: KittyTheme.colors.textMuted,
     textAlign: 'center',
   },
 });

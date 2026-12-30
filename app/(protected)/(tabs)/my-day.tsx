@@ -3,16 +3,16 @@ import { useNavigation } from '@react-navigation/native';
 import { format } from 'date-fns';
 import { pl } from 'date-fns/locale';
 import { useMemo, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { Image, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { StateActionRow } from '@/components/StateActionRow';
 import { ThemedText } from '@/components/ThemedText';
 import {
-  ForestCampTheme,
-  forestCampSoftShadow,
-  forestCampTypography,
-  getForestCampMetrics,
+  getKittyMetrics,
+  KittyTheme,
+  kittySoftShadow,
+  kittyTypography,
   spacing,
-} from '@/constants/ForestCampTheme';
+} from '@/constants/KittyTheme';
 import { useBookStatus } from '@/hooks/useBooks';
 import { useDrawingsStatus } from '@/hooks/useDrawings';
 import { useEquationsStatus, useMathStatus } from '@/hooks/useMath';
@@ -20,6 +20,9 @@ import { useNoRepStatus } from '@/hooks/useNoRep';
 import { useRoutinePlan } from '@/hooks/useRoutinePlan';
 import { useTranslation } from '@/hooks/useTranslation';
 import type { RoutineBlockId } from '@/shared/dailyCommitment';
+
+const mascotWave = require('@/assets/images/mascot/wave.png');
+const mascotCheer = require('@/assets/images/mascot/cheer.png');
 
 type RoutineItem = {
   id: string;
@@ -91,7 +94,7 @@ export default function MyDayScreen() {
   const navigation = useNavigation<any>();
   const bottomTabBarHeight = useBottomTabBarHeight();
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
   const noRepStatus = useNoRepStatus();
   const bookStatus = useBookStatus();
   const drawingsStatus = useDrawingsStatus();
@@ -205,80 +208,92 @@ export default function MyDayScreen() {
     });
   };
 
-  const readingRoutines = filterActiveRoutines([
-    {
-      id: 'routine-1',
-      blockId: 'noRep',
-      title: t('myDay.routine1'),
-      isCompleted: isNoRepCompleted,
-      onPress: navigateToNoRep,
-    },
-    {
-      id: 'routine-2',
-      blockId: 'bookSession1',
-      title: t('myDay.routine2'),
-      isCompleted: isSession1Completed,
-      onPress: navigateToBooksDaily,
-    },
-    {
-      id: 'routine-3',
-      blockId: 'bookSession2',
-      title: t('myDay.routine3'),
-      isCompleted: isSession2Completed,
-      onPress: navigateToBooksDaily,
-    },
-    {
-      id: 'routine-4',
-      blockId: 'bookSession3',
-      title: t('myDay.routine4'),
-      isCompleted: isSession3Completed,
-      onPress: navigateToBooksDaily,
-    },
-  ], isRoutineActive);
+  const readingRoutines = filterActiveRoutines(
+    [
+      {
+        id: 'routine-1',
+        blockId: 'noRep',
+        title: t('myDay.routine1'),
+        isCompleted: isNoRepCompleted,
+        onPress: navigateToNoRep,
+      },
+      {
+        id: 'routine-2',
+        blockId: 'bookSession1',
+        title: t('myDay.routine2'),
+        isCompleted: isSession1Completed,
+        onPress: navigateToBooksDaily,
+      },
+      {
+        id: 'routine-3',
+        blockId: 'bookSession2',
+        title: t('myDay.routine3'),
+        isCompleted: isSession2Completed,
+        onPress: navigateToBooksDaily,
+      },
+      {
+        id: 'routine-4',
+        blockId: 'bookSession3',
+        title: t('myDay.routine4'),
+        isCompleted: isSession3Completed,
+        onPress: navigateToBooksDaily,
+      },
+    ],
+    isRoutineActive
+  );
 
-  const drawingRoutines = filterActiveRoutines([
-    {
-      id: 'routine-5',
-      blockId: 'drawings',
-      title: t('myDay.routine5'),
-      isCompleted: isDrawingsCompleted,
-      onPress: navigateToDrawings,
-    },
-  ], isRoutineActive);
+  const drawingRoutines = filterActiveRoutines(
+    [
+      {
+        id: 'routine-5',
+        blockId: 'drawings',
+        title: t('myDay.routine5'),
+        isCompleted: isDrawingsCompleted,
+        onPress: navigateToDrawings,
+      },
+    ],
+    isRoutineActive
+  );
 
   const mathRoutines = hasGraduatedToEquations
-    ? filterActiveRoutines([
-        {
-          id: 'eq-session-1',
-          blockId: 'mathSession1',
-          title: t('myDay.equationsSet1'),
-          isCompleted: isEqSession1Completed,
-          onPress: navigateToEquations,
-        },
-        {
-          id: 'eq-session-2',
-          blockId: 'mathSession2',
-          title: t('myDay.equationsSet2'),
-          isCompleted: isEqSession2Completed,
-          onPress: navigateToEquations,
-        },
-      ], isRoutineActive)
-      : filterActiveRoutines([
-        {
-          id: 'math-session-1',
-          blockId: 'mathSession1',
-          title: t('myDay.mathSet1'),
-          isCompleted: isMathSession1Completed,
-          onPress: navigateToSets,
-        },
-        {
-          id: 'math-session-2',
-          blockId: 'mathSession2',
-          title: t('myDay.mathSet2'),
-          isCompleted: isMathSession2Completed,
-          onPress: navigateToSets,
-        },
-      ], isRoutineActive);
+    ? filterActiveRoutines(
+        [
+          {
+            id: 'eq-session-1',
+            blockId: 'mathSession1',
+            title: t('myDay.equationsSet1'),
+            isCompleted: isEqSession1Completed,
+            onPress: navigateToEquations,
+          },
+          {
+            id: 'eq-session-2',
+            blockId: 'mathSession2',
+            title: t('myDay.equationsSet2'),
+            isCompleted: isEqSession2Completed,
+            onPress: navigateToEquations,
+          },
+        ],
+        isRoutineActive
+      )
+    : filterActiveRoutines(
+        [
+          {
+            id: 'math-session-1',
+            blockId: 'mathSession1',
+            title: t('myDay.mathSet1'),
+            isCompleted: isMathSession1Completed,
+            onPress: navigateToSets,
+          },
+          {
+            id: 'math-session-2',
+            blockId: 'mathSession2',
+            title: t('myDay.mathSet2'),
+            isCompleted: isMathSession2Completed,
+            onPress: navigateToSets,
+          },
+        ],
+        isRoutineActive
+      );
 
   const allRoutines = [...readingRoutines, ...drawingRoutines, ...mathRoutines];
   const completedCount = allRoutines.filter((r) => r.isCompleted).length;
@@ -307,6 +322,12 @@ export default function MyDayScreen() {
         >
           <View style={styles.heroCard}>
             <View style={styles.heroHeader}>
+              <Image
+                source={nextRoutine ? mascotWave : mascotCheer}
+                style={metrics.isTablet ? styles.mascotTablet : styles.mascot}
+                resizeMode="contain"
+                accessible={false}
+              />
               <View style={styles.heroHeaderCopy}>
                 <ThemedText
                   style={styles.heroTitle}
@@ -390,7 +411,7 @@ export default function MyDayScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: ForestCampTheme.colors.background,
+    backgroundColor: KittyTheme.colors.background,
   },
   canvas: {
     flex: 1,
@@ -405,13 +426,13 @@ const styles = StyleSheet.create({
     paddingTop: spacing.md,
   },
   heroCard: {
-    borderRadius: ForestCampTheme.radius.xl,
-    backgroundColor: ForestCampTheme.colors.card,
+    borderRadius: KittyTheme.radius.xl,
+    backgroundColor: KittyTheme.colors.card,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
+    borderColor: KittyTheme.colors.border,
     padding: spacing.lg,
     gap: spacing.md,
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   heroHeader: {
     flexDirection: 'row',
@@ -419,19 +440,27 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     gap: spacing.md,
   },
+  mascot: {
+    width: 76,
+    height: 96,
+  },
+  mascotTablet: {
+    width: 116,
+    height: 144,
+  },
   heroHeaderCopy: {
     flex: 1,
     gap: spacing.xs,
   },
   heroTitle: {
-    ...forestCampTypography.heading,
-    color: ForestCampTheme.colors.title,
+    ...kittyTypography.heading,
+    color: KittyTheme.colors.title,
     fontSize: 20,
-    lineHeight: 24,
+    lineHeight: 30,
   },
   heroSubtitle: {
-    ...forestCampTypography.body,
-    color: ForestCampTheme.colors.textMuted,
+    ...kittyTypography.body,
+    color: KittyTheme.colors.textMuted,
     fontSize: 14,
     lineHeight: 18,
   },
@@ -439,27 +468,27 @@ const styles = StyleSheet.create({
     minWidth: 74,
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.sm,
-    borderRadius: ForestCampTheme.radius.md,
-    backgroundColor: '#dcefd1',
+    borderRadius: KittyTheme.radius.md,
+    backgroundColor: KittyTheme.colors.primarySoft,
     alignItems: 'center',
   },
   heroPercentText: {
-    ...forestCampTypography.display,
-    color: ForestCampTheme.colors.primaryStrong,
+    ...kittyTypography.display,
+    color: KittyTheme.colors.primaryStrong,
     fontSize: 26,
-    lineHeight: 28,
+    lineHeight: 39,
   },
   progressTrack: {
     width: '100%',
     height: 12,
     borderRadius: 999,
-    backgroundColor: '#dbe9cf',
+    backgroundColor: KittyTheme.colors.track,
     overflow: 'hidden',
   },
   progressFill: {
     height: '100%',
     borderRadius: 999,
-    backgroundColor: ForestCampTheme.colors.primary,
+    backgroundColor: KittyTheme.colors.primary,
   },
   statsRow: {
     flexDirection: 'row',
@@ -467,25 +496,25 @@ const styles = StyleSheet.create({
   },
   statCard: {
     flex: 1,
-    borderRadius: ForestCampTheme.radius.md,
+    borderRadius: KittyTheme.radius.md,
     paddingVertical: spacing.md,
     paddingHorizontal: spacing.sm,
     alignItems: 'center',
-    backgroundColor: ForestCampTheme.colors.cardMuted,
+    backgroundColor: KittyTheme.colors.cardMuted,
     borderWidth: 1,
-    borderColor: ForestCampTheme.colors.border,
+    borderColor: KittyTheme.colors.border,
   },
   statValue: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 18,
-    lineHeight: 22,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 27,
+    color: KittyTheme.colors.title,
   },
   statLabel: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 12,
     lineHeight: 14,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
     textAlign: 'center',
   },
   heroActions: {
@@ -495,45 +524,47 @@ const styles = StyleSheet.create({
   toggleButton: {
     flex: 1,
     minHeight: 48,
-    borderRadius: ForestCampTheme.radius.md,
+    borderRadius: KittyTheme.radius.md,
     borderWidth: 1,
-    borderColor: ForestCampTheme.colors.borderStrong,
+    borderColor: KittyTheme.colors.borderStrong,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: '#edf6e5',
+    backgroundColor: KittyTheme.colors.primarySoft,
     paddingHorizontal: spacing.md,
   },
   toggleButtonText: {
-    ...forestCampTypography.heading,
-    color: ForestCampTheme.colors.primaryStrong,
+    ...kittyTypography.heading,
+    color: KittyTheme.colors.primaryStrong,
     fontSize: 13,
+    lineHeight: 20,
     textAlign: 'center',
   },
   nextStepButton: {
     flex: 1,
     minHeight: 48,
-    borderRadius: ForestCampTheme.radius.md,
+    borderRadius: KittyTheme.radius.md,
     borderWidth: 1,
-    borderColor: ForestCampTheme.colors.primaryStrong,
+    borderColor: KittyTheme.colors.primaryStrong,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: ForestCampTheme.colors.primary,
+    backgroundColor: KittyTheme.colors.primary,
     paddingHorizontal: spacing.md,
   },
   nextStepButtonText: {
-    ...forestCampTypography.heading,
-    color: '#ffffff',
+    ...kittyTypography.heading,
+    color: KittyTheme.colors.onPrimary,
     fontSize: 13,
+    lineHeight: 20,
     textAlign: 'center',
   },
   sectionCard: {
-    borderRadius: ForestCampTheme.radius.lg,
-    backgroundColor: ForestCampTheme.colors.card,
+    borderRadius: KittyTheme.radius.lg,
+    backgroundColor: KittyTheme.colors.card,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
+    borderColor: KittyTheme.colors.border,
     padding: spacing.lg,
     gap: spacing.md,
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   sectionHeader: {
     flexDirection: 'row',
@@ -541,10 +572,10 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   sectionTitle: {
-    ...forestCampTypography.heading,
-    color: ForestCampTheme.colors.title,
+    ...kittyTypography.heading,
+    color: KittyTheme.colors.title,
     fontSize: 20,
-    lineHeight: 24,
+    lineHeight: 30,
   },
   sectionPercentBadge: {
     minWidth: 56,
@@ -554,19 +585,19 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   sectionPercentReading: {
-    backgroundColor: '#dcefd1',
+    backgroundColor: KittyTheme.colors.primarySoft,
   },
   sectionPercentDrawings: {
-    backgroundColor: '#f4ebcc',
+    backgroundColor: KittyTheme.colors.warningSoft,
   },
   sectionPercentMath: {
-    backgroundColor: '#e2e8d2',
+    backgroundColor: KittyTheme.colors.plumSoft,
   },
   sectionPercentText: {
-    ...forestCampTypography.heading,
-    color: ForestCampTheme.colors.primaryStrong,
+    ...kittyTypography.heading,
+    color: KittyTheme.colors.primaryStrong,
     fontSize: 13,
-    lineHeight: 15,
+    lineHeight: 20,
   },
   sectionRows: {
     gap: spacing.sm,

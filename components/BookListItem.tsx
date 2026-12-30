@@ -1,12 +1,8 @@
-import { Pressable, StyleSheet } from 'react-native';
+import { Image, Pressable, StyleSheet } from 'react-native';
 import { ThemedText } from '@/components/ThemedText';
 import { ThemedView } from '@/components/ThemedView';
-import {
-  ForestCampTheme,
-  forestCampSoftShadow,
-  forestCampTypography,
-  spacing,
-} from '@/constants/ForestCampTheme';
+import { KittyTheme, kittySoftShadow, kittyTypography, spacing } from '@/constants/KittyTheme';
+import { useTranslation } from '@/hooks/useTranslation';
 import type { Book } from '@/types/book';
 
 interface BookListItemProps {
@@ -17,6 +13,7 @@ interface BookListItemProps {
 }
 
 export function BookListItem({ book, isCompleted, isAccessible, onPress }: BookListItemProps) {
+  const { t } = useTranslation();
   const canInteract = isCompleted || isAccessible;
 
   return (
@@ -25,27 +22,28 @@ export function BookListItem({ book, isCompleted, isAccessible, onPress }: BookL
         styles.bookItem,
         {
           backgroundColor:
-            pressed && canInteract ? ForestCampTheme.colors.cardMuted : ForestCampTheme.colors.card,
-          borderColor: ForestCampTheme.colors.border,
+            pressed && canInteract ? KittyTheme.colors.cardMuted : KittyTheme.colors.card,
+          borderColor: KittyTheme.colors.border,
           opacity: canInteract ? 1 : 0.4,
         },
       ]}
       onPress={canInteract ? onPress : undefined}
       disabled={!canInteract}
     >
+      <Image source={book.book.pages[0].image} style={styles.cover} resizeMode="cover" />
       <ThemedView style={styles.bookContent}>
         <ThemedText style={[styles.bookTitle, !canInteract && styles.disabledText]}>
           {book.book.title}
         </ThemedText>
         <ThemedView style={styles.bookStats}>
           <ThemedText style={[styles.bookInfo, !canInteract && styles.disabledText]}>
-            {book.book.pages.length} stron
+            {t('booksList.pages', { count: book.book.pages.length })}
           </ThemedText>
           <ThemedText style={[styles.bookInfo, !canInteract && styles.disabledText]}>
-            {book.words.length} zestawów słów
+            {t('booksList.wordSets', { count: book.words.length })}
           </ThemedText>
           <ThemedText style={[styles.bookInfo, !canInteract && styles.disabledText]}>
-            {book.sentences.length} zestawów zdań
+            {t('booksList.sentenceSets', { count: book.sentences.length })}
           </ThemedText>
         </ThemedView>
       </ThemedView>
@@ -58,19 +56,26 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    padding: spacing.lg,
-    borderRadius: ForestCampTheme.radius.lg,
+    gap: spacing.lg,
+    padding: spacing.md,
+    borderRadius: KittyTheme.radius.lg,
     borderWidth: 2,
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
+  },
+  cover: {
+    width: 104,
+    height: 104,
+    borderRadius: KittyTheme.radius.md,
   },
   bookContent: {
     flex: 1,
     backgroundColor: 'transparent',
   },
   bookTitle: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 18,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 27,
+    color: KittyTheme.colors.title,
     marginBottom: spacing.sm,
   },
   bookStats: {
@@ -78,9 +83,9 @@ const styles = StyleSheet.create({
     backgroundColor: 'transparent',
   },
   bookInfo: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 14,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
   },
   disabledText: {
     opacity: 0.6,

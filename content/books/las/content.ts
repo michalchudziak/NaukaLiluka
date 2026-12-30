@@ -5,40 +5,40 @@ const las: Book = {
     title: 'Las',
     pages: [
       {
-        sentences: ['Karol idzie do lasu.'],
-        image: require('./las-page-01.png'),
+        sentences: ['Fela idzie do lasu.'],
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['Karol biega w lesie.'],
-        image: require('./las-page-02.png'),
+        sentences: ['Tata zbiera grzyby.'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['Karol śpiewa w lesie.'],
-        image: require('./las-page-03.png'),
+        sentences: ['Kto śpi w lesie?'],
+        image: require('./page-03.jpg'),
       },
       {
-        sentences: ['Karol skacze w lesie.'],
-        image: require('./las-page-04.png'),
+        sentences: ['Tu cicho śpi Olek.'],
+        image: require('./page-04.jpg'),
       },
       {
-        sentences: ['Karol odpoczywa w lesie.'],
-        image: require('./las-page-05.png'),
+        sentences: ['Olek też zbiera grzyby.'],
+        image: require('./page-05.jpg'),
       },
       {
-        sentences: ['Karol wraca do domu.'],
-        image: require('./las-page-06.png'),
+        sentences: ['Fela wraca do domu.'],
+        image: require('./page-06.jpg'),
       },
     ],
   },
   words: [
     ['idzie', 'do', 'lasu'],
-    ['biega', 'lesie', 'śpiewa'],
-    ['skacze', 'odpoczywa', 'wraca'],
+    ['lesie', 'zbiera', 'grzyby'],
+    ['śpi', 'cicho', 'wraca'],
   ],
   sentences: [
-    ['Karolcia idzie do lasu.', 'Tata idzie do domu.', 'Mama idzie do domu.'],
-    ['Lora biega w lesie.', 'Karolcia śpiewa w domu.', 'Tata biega w lesie.'],
-    ['Karol skacze w domu.', 'Mama odpoczywa w domu.', 'Lora wraca do domu.'],
+    ['Olek idzie do lasu.', 'Mama idzie do domu.', 'Kto idzie do lasu?'],
+    ['Bronka zbiera grzyby.', 'Kto jest w lesie?', 'Tu rosną grzyby.'],
+    ['Mama cicho czyta książkę.', 'Tata wraca do domu.', 'Bronka śpi w domu.'],
   ],
 };
 

@@ -1,13 +1,9 @@
 import { Text, type TextProps, useWindowDimensions } from 'react-native';
-import {
-  ForestCampTheme,
-  forestCampTypography,
-  getForestCampMetrics,
-} from '@/constants/ForestCampTheme';
+import { getKittyMetrics, KittyTheme, kittyTypography } from '@/constants/KittyTheme';
 
 export function ThemedTitle({ style, ...props }: TextProps) {
   const { width } = useWindowDimensions();
-  const { isTablet } = getForestCampMetrics(width);
+  const { isTablet } = getKittyMetrics(width);
 
   return (
     <Text
@@ -16,9 +12,9 @@ export function ThemedTitle({ style, ...props }: TextProps) {
       maxFontSizeMultiplier={1.2}
       style={[
         {
-          ...forestCampTypography.display,
+          ...kittyTypography.display,
           fontSize: isTablet ? 28 : 24,
-          color: ForestCampTheme.colors.title,
+          color: KittyTheme.colors.title,
           textAlign: 'center',
         },
         style,

@@ -1,6 +1,6 @@
 import { StyleSheet, View } from 'react-native';
 import Animated, { useAnimatedStyle, withTiming } from 'react-native-reanimated';
-import { ForestCampTheme, spacing } from '@/constants/ForestCampTheme';
+import { KittyTheme, spacing } from '@/constants/KittyTheme';
 
 interface OnboardingDotsProps {
   count: number;
@@ -21,10 +21,9 @@ export function OnboardingDots({ count, activeIndex }: OnboardingDotsProps) {
 function Dot({ active }: { active: boolean }) {
   const animatedStyle = useAnimatedStyle(() => ({
     width: withTiming(active ? 24 : 8, { duration: 300 }),
-    backgroundColor: withTiming(
-      active ? ForestCampTheme.colors.primary : ForestCampTheme.colors.border,
-      { duration: 300 }
-    ),
+    backgroundColor: withTiming(active ? KittyTheme.colors.primary : KittyTheme.colors.border, {
+      duration: 300,
+    }),
   }));
 
   return <Animated.View style={[styles.dot, animatedStyle]} />;

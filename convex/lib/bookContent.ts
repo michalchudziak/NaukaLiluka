@@ -16,22 +16,22 @@ export type BookMeta = {
 };
 
 export const BOOK_METADATA: BookMeta[] = [
-  { title: 'Rodzina', tripleCount: 3, sentenceFlags: [false, true, true] },
-  { title: 'Dom', tripleCount: 3, sentenceFlags: [true, true, true] },
+  { title: 'Rodzina Feli', tripleCount: 3, sentenceFlags: [false, true, true] },
+  { title: 'Fela w domu', tripleCount: 3, sentenceFlags: [true, true, true] },
   { title: 'Ogród', tripleCount: 3, sentenceFlags: [true, true, true] },
   { title: 'Las', tripleCount: 3, sentenceFlags: [true, true, true] },
-  { title: 'Wakacje', tripleCount: 3, sentenceFlags: [true, true, true] },
-  { title: 'Wycieczka do Zoo', tripleCount: 3, sentenceFlags: [true, true, true] },
+  { title: 'Wakacje nad morzem', tripleCount: 3, sentenceFlags: [true, true, true] },
+  { title: 'Fela w zoo', tripleCount: 3, sentenceFlags: [true, true, true] },
   { title: 'Obiad u dziadków', tripleCount: 3, sentenceFlags: [true, true, true] },
   { title: 'Zakupy', tripleCount: 3, sentenceFlags: [true, true, true] },
   { title: 'Plac zabaw', tripleCount: 3, sentenceFlags: [true, true, true] },
   { title: 'Kuchnia', tripleCount: 3, sentenceFlags: [true, true, true] },
-  { title: 'Urodziny', tripleCount: 3, sentenceFlags: [true, true, true] },
+  { title: 'Urodziny Feli', tripleCount: 3, sentenceFlags: [true, true, true] },
   { title: 'Spacer w parku', tripleCount: 3, sentenceFlags: [true, true, true] },
   { title: 'Deszczowy dzień', tripleCount: 3, sentenceFlags: [true, true, true] },
-  { title: 'Wieczór z muzyką', tripleCount: 3, sentenceFlags: [true, true, true] },
-  { title: 'Piknik w parku', tripleCount: 3, sentenceFlags: [true, true, true] },
-  { title: 'Rower w parku', tripleCount: 3, sentenceFlags: [true, true, true] },
+  { title: 'Domowy koncert', tripleCount: 3, sentenceFlags: [true, true, true] },
+  { title: 'Piknik', tripleCount: 3, sentenceFlags: [true, true, true] },
+  { title: 'Rower', tripleCount: 3, sentenceFlags: [true, true, true] },
 ];
 
 /** Expected number of books — must match content/books/index.ts length. */

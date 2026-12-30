@@ -3,7 +3,7 @@ export default [
     title: 'Pojazdy lądowe',
     images: [
       {
-        image: require('./vehicles-land/car.png'),
+        image: require('./vehicles-land/car.jpg'),
         description: 'Samochód',
         facts: [
           'Samochód ma zwykle cztery koła.',
@@ -14,7 +14,7 @@ export default [
         ],
       },
       {
-        image: require('./vehicles-land/bus.png'),
+        image: require('./vehicles-land/bus.jpg'),
         description: 'Autobus',
         facts: [
           'Autobus przewozi wiele osób jednocześnie.',
@@ -25,7 +25,7 @@ export default [
         ],
       },
       {
-        image: require('./vehicles-land/train.png'),
+        image: require('./vehicles-land/train.jpg'),
         description: 'Pociąg',
         facts: [
           'Pociąg jedzie po torach stalowych.',
@@ -36,7 +36,7 @@ export default [
         ],
       },
       {
-        image: require('./vehicles-land/tram.png'),
+        image: require('./vehicles-land/tram.jpg'),
         description: 'Tramwaj',
         facts: [
           'Tramwaj jeździ po szynach w mieście.',
@@ -47,7 +47,7 @@ export default [
         ],
       },
       {
-        image: require('./vehicles-land/bicycle.png'),
+        image: require('./vehicles-land/bicycle.jpg'),
         description: 'Rower',
         facts: [
           'Rower ma dwa koła.',
@@ -58,7 +58,7 @@ export default [
         ],
       },
       {
-        image: require('./vehicles-land/motorcycle.png'),
+        image: require('./vehicles-land/motorcycle.jpg'),
         description: 'Motocykl',
         facts: [
           'Motocykl ma zwykle dwa koła.',
@@ -69,7 +69,7 @@ export default [
         ],
       },
       {
-        image: require('./vehicles-land/tractor.png'),
+        image: require('./vehicles-land/tractor.jpg'),
         description: 'Traktor',
         facts: [
           'Traktor pracuje na polu i pomaga rolnikom.',
@@ -80,7 +80,7 @@ export default [
         ],
       },
       {
-        image: require('./vehicles-land/fire-truck.png'),
+        image: require('./vehicles-land/fire-truck.jpg'),
         description: 'Wóz strażacki',
         facts: [
           'Wóz strażacki przewozi strażaków i sprzęt ratunkowy.',
@@ -96,7 +96,7 @@ export default [
     title: 'Pojazdy powietrzne i wodne',
     images: [
       {
-        image: require('./vehicles-air-water/airplane.png'),
+        image: require('./vehicles-air-water/airplane.jpg'),
         description: 'Samolot',
         facts: [
           'Samolot lata w powietrzu dzięki skrzydłom i silnikom.',
@@ -107,7 +107,7 @@ export default [
         ],
       },
       {
-        image: require('./vehicles-air-water/helicopter.png'),
+        image: require('./vehicles-air-water/helicopter.jpg'),
         description: 'Helikopter',
         facts: [
           'Helikopter unosi się dzięki obracającym się wirnikom.',
@@ -118,7 +118,7 @@ export default [
         ],
       },
       {
-        image: require('./vehicles-air-water/sailboat.png'),
+        image: require('./vehicles-air-water/sailboat.jpg'),
         description: 'Żaglówka',
         facts: [
           'Żaglówka płynie dzięki wiatrowi, który napina żagle.',
@@ -129,7 +129,7 @@ export default [
         ],
       },
       {
-        image: require('./vehicles-air-water/ship.png'),
+        image: require('./vehicles-air-water/ship.jpg'),
         description: 'Statek',
         facts: [
           'Statek może przewozić ludzi lub towary po morzu.',
@@ -140,7 +140,7 @@ export default [
         ],
       },
       {
-        image: require('./vehicles-air-water/submarine.png'),
+        image: require('./vehicles-air-water/submarine.jpg'),
         description: 'Okręt podwodny',
         facts: [
           'Okręt podwodny pływa pod wodą i wynurza się na powierzchnię.',
@@ -151,7 +151,7 @@ export default [
         ],
       },
       {
-        image: require('./vehicles-air-water/hot-air-balloon.png'),
+        image: require('./vehicles-air-water/hot-air-balloon.jpg'),
         description: 'Balon',
         facts: [
           'Balon unosi się dzięki gorącemu powietrzu w dużym płótnie.',
@@ -162,7 +162,7 @@ export default [
         ],
       },
       {
-        image: require('./vehicles-air-water/rocket.png'),
+        image: require('./vehicles-air-water/rocket.jpg'),
         description: 'Rakieta',
         facts: [
           'Rakieta leci w kosmos dzięki silnym silnikom i paliwu.',
@@ -173,7 +173,7 @@ export default [
         ],
       },
       {
-        image: require('./vehicles-air-water/kayak.png'),
+        image: require('./vehicles-air-water/kayak.jpg'),
         description: 'Kajak',
         facts: [
           'Kajak to mała łódka, którą wiosłuje się dwoma wiosłami.',
@@ -189,7 +189,7 @@ export default [
     title: 'Warzywa',
     images: [
       {
-        image: require('./vegetables2/carrot.png'),
+        image: require('./vegetables2/carrot.jpg'),
         description: 'Marchewka',
         facts: [
           'Marchewka jest pomarańczowa i chrupiąca.',
@@ -200,7 +200,7 @@ export default [
         ],
       },
       {
-        image: require('./vegetables2/cucumber.png'),
+        image: require('./vegetables2/cucumber.jpg'),
         description: 'Ogórek',
         facts: [
           'Ogórek jest zielony i orzeźwiający.',
@@ -211,7 +211,7 @@ export default [
         ],
       },
       {
-        image: require('./vegetables2/tomato.png'),
+        image: require('./vegetables2/tomato.jpg'),
         description: 'Pomidor',
         facts: [
           'Pomidor jest czerwony lub zielony.',
@@ -222,7 +222,7 @@ export default [
         ],
       },
       {
-        image: require('./vegetables2/potato.png'),
+        image: require('./vegetables2/potato.jpg'),
         description: 'Ziemniak',
         facts: [
           'Ziemniak rośnie pod ziemią jako bulwa.',
@@ -233,7 +233,7 @@ export default [
         ],
       },
       {
-        image: require('./vegetables2/broccoli.png'),
+        image: require('./vegetables2/broccoli.jpg'),
         description: 'Brokuł',
         facts: [
           'Brokuł ma zielone różyczki przypominające drzewo.',
@@ -244,7 +244,7 @@ export default [
         ],
       },
       {
-        image: require('./vegetables2/pepper.png'),
+        image: require('./vegetables2/pepper.jpg'),
         description: 'Papryka',
         facts: [
           'Papryka może być kolorowa i słodka.',
@@ -255,7 +255,7 @@ export default [
         ],
       },
       {
-        image: require('./vegetables2/onion.png'),
+        image: require('./vegetables2/onion.jpg'),
         description: 'Cebula',
         facts: [
           'Cebula ma warstwy i ostry smak.',
@@ -266,7 +266,7 @@ export default [
         ],
       },
       {
-        image: require('./vegetables2/pumpkin.png'),
+        image: require('./vegetables2/pumpkin.jpg'),
         description: 'Dynia',
         facts: [
           'Dynia jest duża i ma twardą skórę.',
@@ -282,7 +282,7 @@ export default [
     title: 'Ptaki',
     images: [
       {
-        image: require('./birds/eagle.png'),
+        image: require('./birds/eagle.jpg'),
         description: 'Orzeł',
         facts: [
           'Orzeł to duży ptak drapieżny z silnymi pazurami i zakrzywionym dziobem.',
@@ -293,7 +293,7 @@ export default [
         ],
       },
       {
-        image: require('./birds/owl.png'),
+        image: require('./birds/owl.jpg'),
         description: 'Sowa',
         facts: [
           'Sowa to nocny ptak z dużymi oczami i cichym lotem.',
@@ -304,7 +304,7 @@ export default [
         ],
       },
       {
-        image: require('./birds/sparrow.png'),
+        image: require('./birds/sparrow.jpg'),
         description: 'Wróbel',
         facts: [
           'Wróbel to mały ptak często spotykany w miastach i na wsiach.',
@@ -315,7 +315,7 @@ export default [
         ],
       },
       {
-        image: require('./birds/stork.png'),
+        image: require('./birds/stork.jpg'),
         description: 'Bocian',
         facts: [
           'Bocian to duży ptak z długimi nogami i długim dziobem.',
@@ -326,7 +326,7 @@ export default [
         ],
       },
       {
-        image: require('./birds/duck.png'),
+        image: require('./birds/duck.jpg'),
         description: 'Kaczka',
         facts: [
           'Kaczka to ptak wodny z błoniastymi stopami do pływania.',
@@ -337,7 +337,7 @@ export default [
         ],
       },
       {
-        image: require('./birds/swan.png'),
+        image: require('./birds/swan.jpg'),
         description: 'Łabędź',
         facts: [
           'Łabędź to duży ptak wodny o długiej szyi i białych piórach.',
@@ -348,7 +348,7 @@ export default [
         ],
       },
       {
-        image: require('./birds/penguin.png'),
+        image: require('./birds/penguin.jpg'),
         description: 'Pingwin',
         facts: [
           'Pingwin to ptak, który nie lata, ale świetnie pływa.',
@@ -359,7 +359,7 @@ export default [
         ],
       },
       {
-        image: require('./birds/woodpecker.png'),
+        image: require('./birds/woodpecker.jpg'),
         description: 'Dzięcioł',
         facts: [
           'Dzięcioł dobija dziobem w drzewo, by szukać owadów.',
@@ -375,7 +375,7 @@ export default [
     title: 'Instrumenty muzyczne',
     images: [
       {
-        image: require('./instruments/piano.png'),
+        image: require('./instruments/piano.jpg'),
         description: 'Fortepian',
         facts: [
           'Fortepian ma klawisze, które naciskamy palcami.',
@@ -386,7 +386,7 @@ export default [
         ],
       },
       {
-        image: require('./instruments/guitar.png'),
+        image: require('./instruments/guitar.jpg'),
         description: 'Gitara',
         facts: [
           'Gitara ma sześć strun, które szarpiemy palcami.',
@@ -397,7 +397,7 @@ export default [
         ],
       },
       {
-        image: require('./instruments/violin.png'),
+        image: require('./instruments/violin.jpg'),
         description: 'Skrzypce',
         facts: [
           'Skrzypce mają cztery struny.',
@@ -408,7 +408,7 @@ export default [
         ],
       },
       {
-        image: require('./instruments/drums.png'),
+        image: require('./instruments/drums.jpg'),
         description: 'Perkusja',
         facts: [
           'Perkusja to zestaw bębnów i talerzy.',
@@ -419,7 +419,7 @@ export default [
         ],
       },
       {
-        image: require('./instruments/flute.png'),
+        image: require('./instruments/flute.jpg'),
         description: 'Flet',
         facts: [
           'Flet jest długą rurką z otworami.',
@@ -430,7 +430,7 @@ export default [
         ],
       },
       {
-        image: require('./instruments/trumpet.png'),
+        image: require('./instruments/trumpet.jpg'),
         description: 'Trąbka',
         facts: [
           'Trąbka ma metalowy kształt i ciekawy dźwięk.',
@@ -441,7 +441,7 @@ export default [
         ],
       },
       {
-        image: require('./instruments/saxophone.png'),
+        image: require('./instruments/saxophone.jpg'),
         description: 'Saksofon',
         facts: [
           'Saksofon jest zrobiony z metalu i ma ustnik.',
@@ -452,7 +452,7 @@ export default [
         ],
       },
       {
-        image: require('./instruments/accordion.png'),
+        image: require('./instruments/accordion.jpg'),
         description: 'Akordeon',
         facts: [
           'Akordeon ma miech, klawisze i guziki.',
@@ -468,7 +468,7 @@ export default [
     title: 'Zawody',
     images: [
       {
-        image: require('./jobs/doctor.png'),
+        image: require('./jobs/doctor.jpg'),
         description: 'Lekarz',
         facts: [
           'Lekarz pomaga ludziom wrócić do zdrowia.',
@@ -479,7 +479,7 @@ export default [
         ],
       },
       {
-        image: require('./jobs/firefighter.png'),
+        image: require('./jobs/firefighter.jpg'),
         description: 'Strażak',
         facts: [
           'Strażak gasi pożary i ratuje ludzi z niebezpieczeństw.',
@@ -490,7 +490,7 @@ export default [
         ],
       },
       {
-        image: require('./jobs/teacher.png'),
+        image: require('./jobs/teacher.jpg'),
         description: 'Nauczyciel',
         facts: [
           'Nauczyciel uczy dzieci czytać, pisać i liczyć.',
@@ -501,7 +501,7 @@ export default [
         ],
       },
       {
-        image: require('./jobs/police-officer.png'),
+        image: require('./jobs/police-officer.jpg'),
         description: 'Policjant',
         facts: [
           'Policjant pomaga utrzymać porządek i dbać o bezpieczeństwo.',
@@ -512,7 +512,7 @@ export default [
         ],
       },
       {
-        image: require('./jobs/chef.png'),
+        image: require('./jobs/chef.jpg'),
         description: 'Kucharz',
         facts: [
           'Kucharz przygotowuje posiłki, dbając o smak i bezpieczeństwo.',
@@ -523,7 +523,7 @@ export default [
         ],
       },
       {
-        image: require('./jobs/pilot.png'),
+        image: require('./jobs/pilot.jpg'),
         description: 'Pilot',
         facts: [
           'Pilot steruje samolotem, by bezpiecznie przewieźć pasażerów.',
@@ -534,7 +534,7 @@ export default [
         ],
       },
       {
-        image: require('./jobs/farmer.png'),
+        image: require('./jobs/farmer.jpg'),
         description: 'Rolnik',
         facts: [
           'Rolnik uprawia rośliny i hoduje zwierzęta na farmie.',
@@ -545,7 +545,7 @@ export default [
         ],
       },
       {
-        image: require('./jobs/astronaut.png'),
+        image: require('./jobs/astronaut.jpg'),
         description: 'Astronauta',
         facts: [
           'Astronauta lata w kosmos, by odkrywać inne planety i gwiazdy.',
@@ -561,7 +561,7 @@ export default [
     title: 'Dinozaury',
     images: [
       {
-        image: require('./dinosaurs/tyrannosaurus.png'),
+        image: require('./dinosaurs/tyrannosaurus.jpg'),
         description: 'Tyranozaur',
         facts: [
           'Tyranozaur miał bardzo silne szczęki i ostre zęby.',
@@ -572,7 +572,7 @@ export default [
         ],
       },
       {
-        image: require('./dinosaurs/triceratops.png'),
+        image: require('./dinosaurs/triceratops.jpg'),
         description: 'Triceratops',
         facts: [
           'Triceratops miał trzy rogi i kościstą kryzę na szyi.',
@@ -583,7 +583,7 @@ export default [
         ],
       },
       {
-        image: require('./dinosaurs/stegosaurus.png'),
+        image: require('./dinosaurs/stegosaurus.jpg'),
         description: 'Stegozaur',
         facts: [
           'Stegozaur miał duże płytki kostne wzdłuż grzbietu.',
@@ -594,7 +594,7 @@ export default [
         ],
       },
       {
-        image: require('./dinosaurs/brachiosaurus.png'),
+        image: require('./dinosaurs/brachiosaurus.jpg'),
         description: 'Brachiozaur',
         facts: [
           'Brachiozaur miał bardzo długą szyję i sięgał po liście wysoko.',
@@ -605,7 +605,7 @@ export default [
         ],
       },
       {
-        image: require('./dinosaurs/velociraptor.png'),
+        image: require('./dinosaurs/velociraptor.jpg'),
         description: 'Welociraptor',
         facts: [
           'Welociraptor był niewielki i miał pióra.',
@@ -616,7 +616,7 @@ export default [
         ],
       },
       {
-        image: require('./dinosaurs/ankylosaurus.png'),
+        image: require('./dinosaurs/ankylosaurus.jpg'),
         description: 'Ankylozaur',
         facts: [
           'Ankylozaur miał ciężką pancerzowatą zbroję z kości.',
@@ -627,7 +627,7 @@ export default [
         ],
       },
       {
-        image: require('./dinosaurs/diplodocus.png'),
+        image: require('./dinosaurs/diplodocus.jpg'),
         description: 'Diplodok',
         facts: [
           'Diplodok miał bardzo długą szyję i ogon.',
@@ -638,7 +638,7 @@ export default [
         ],
       },
       {
-        image: require('./dinosaurs/spinosaurus.png'),
+        image: require('./dinosaurs/spinosaurus.jpg'),
         description: 'Spinozaur',
         facts: [
           'Spinozaur miał wysoki żagiel na grzbiecie.',
@@ -654,7 +654,7 @@ export default [
     title: 'Sporty',
     images: [
       {
-        image: require('./sports/football.png'),
+        image: require('./sports/football.jpg'),
         description: 'Piłka nożna',
         facts: [
           'W piłce nożnej gra się nogami, rzadko rękami.',
@@ -665,7 +665,7 @@ export default [
         ],
       },
       {
-        image: require('./sports/basketball.png'),
+        image: require('./sports/basketball.jpg'),
         description: 'Koszykówka',
         facts: [
           'W koszykówce trzeba wrzucić piłkę do kosza ponad obręczą.',
@@ -676,7 +676,7 @@ export default [
         ],
       },
       {
-        image: require('./sports/tennis.png'),
+        image: require('./sports/tennis.jpg'),
         description: 'Tenis',
         facts: [
           'Tenis gra się rakietą i piłką na korcie.',
@@ -687,7 +687,7 @@ export default [
         ],
       },
       {
-        image: require('./sports/volleyball.png'),
+        image: require('./sports/volleyball.jpg'),
         description: 'Siatkówka',
         facts: [
           'W siatkówce drużyny przepuszczają piłkę nad siatką.',
@@ -698,7 +698,7 @@ export default [
         ],
       },
       {
-        image: require('./sports/swimming.png'),
+        image: require('./sports/swimming.jpg'),
         description: 'Pływanie',
         facts: [
           'Pływanie to ruch w wodzie przy użyciu rąk i nóg.',
@@ -709,7 +709,7 @@ export default [
         ],
       },
       {
-        image: require('./sports/skiing.png'),
+        image: require('./sports/skiing.jpg'),
         description: 'Narciarstwo',
         facts: [
           'Narciarstwo jest sportem zimowym na śniegu, z nartami i kijkami.',
@@ -720,7 +720,7 @@ export default [
         ],
       },
       {
-        image: require('./sports/gymnastics.png'),
+        image: require('./sports/gymnastics.jpg'),
         description: 'Gimnastyka',
         facts: [
           'Gimnastyka rozwija siłę, gibkość i równowagę ciała.',
@@ -731,7 +731,7 @@ export default [
         ],
       },
       {
-        image: require('./sports/athletics.png'),
+        image: require('./sports/athletics.jpg'),
         description: 'Lekkoatletyka',
         facts: [
           'Lekkoatletyka obejmuje biegi, skoki i rzuty.',
@@ -747,7 +747,7 @@ export default [
     title: 'Zwierzęta morskie',
     images: [
       {
-        image: require('./sea-animals/dolphin.png'),
+        image: require('./sea-animals/dolphin.jpg'),
         description: 'Delfin',
         facts: [
           'Delfiny to ssaki morskie, oddychają powietrzem przez otwór na głowie.',
@@ -758,7 +758,7 @@ export default [
         ],
       },
       {
-        image: require('./sea-animals/whale.png'),
+        image: require('./sea-animals/whale.jpg'),
         description: 'Wieloryb',
         facts: [
           'Wieloryby to duże ssaki żyjące w oceanie.',
@@ -769,7 +769,7 @@ export default [
         ],
       },
       {
-        image: require('./sea-animals/shark.png'),
+        image: require('./sea-animals/shark.jpg'),
         description: 'Rekin',
         facts: [
           'Rekiny to ryby mające płetwy i szkielet zbudowany z chrząstki.',
@@ -780,7 +780,7 @@ export default [
         ],
       },
       {
-        image: require('./sea-animals/octopus.png'),
+        image: require('./sea-animals/octopus.jpg'),
         description: 'Ośmiornica',
         facts: [
           'Ośmiornica ma osiem ramion pokrytych przyssawkami.',
@@ -791,7 +791,7 @@ export default [
         ],
       },
       {
-        image: require('./sea-animals/sea-turtle.png'),
+        image: require('./sea-animals/sea-turtle.jpg'),
         description: 'Żółw morski',
         facts: [
           'Żółwie morskie mają twardą skorupę zwaną pancerzem.',
@@ -802,7 +802,7 @@ export default [
         ],
       },
       {
-        image: require('./sea-animals/seahorse.png'),
+        image: require('./sea-animals/seahorse.jpg'),
         description: 'Konik morski',
         facts: [
           'Konik morski ma pionową pozycję i ogon zwinięty.',
@@ -813,7 +813,7 @@ export default [
         ],
       },
       {
-        image: require('./sea-animals/jellyfish.png'),
+        image: require('./sea-animals/jellyfish.jpg'),
         description: 'Meduza',
         facts: [
           'Meduzy mają galaretowate ciało i długie czułki.',
@@ -824,7 +824,7 @@ export default [
         ],
       },
       {
-        image: require('./sea-animals/crab.png'),
+        image: require('./sea-animals/crab.jpg'),
         description: 'Krab',
         facts: [
           'Kraby mają twardy pancerz i szczypce z przodu.',
@@ -840,7 +840,7 @@ export default [
     title: 'Kosmos',
     images: [
       {
-        image: require('./space2/sun.png'),
+        image: require('./space2/sun.jpg'),
         description: 'Słońce',
         facts: [
           'Słońce jest gwiazdą i centrum Układu Słonecznego.',
@@ -851,7 +851,7 @@ export default [
         ],
       },
       {
-        image: require('./space2/moon.png'),
+        image: require('./space2/moon.jpg'),
         description: 'Księżyc',
         facts: [
           'Księżyc jest naturalnym satelitą Ziemi.',
@@ -862,7 +862,7 @@ export default [
         ],
       },
       {
-        image: require('./space2/earth.png'),
+        image: require('./space2/earth.jpg'),
         description: 'Ziemia',
         facts: [
           'Ziemia jest trzecią planetą od Słońca.',
@@ -873,7 +873,7 @@ export default [
         ],
       },
       {
-        image: require('./space2/mars.png'),
+        image: require('./space2/mars.jpg'),
         description: 'Mars',
         facts: [
           'Mars bywa nazywany Czerwoną Planetą z powodu tlenków żelaza.',
@@ -884,7 +884,7 @@ export default [
         ],
       },
       {
-        image: require('./space2/jupiter.png'),
+        image: require('./space2/jupiter.jpg'),
         description: 'Jowisz',
         facts: [
           'Jowisz jest największą planetą Układu Słonecznego.',
@@ -895,7 +895,7 @@ export default [
         ],
       },
       {
-        image: require('./space2/saturn.png'),
+        image: require('./space2/saturn.jpg'),
         description: 'Saturn',
         facts: [
           'Saturn ma rozległe pierścienie z lodu i skał.',
@@ -906,7 +906,7 @@ export default [
         ],
       },
       {
-        image: require('./space2/comet.png'),
+        image: require('./space2/comet.jpg'),
         description: 'Kometa',
         facts: [
           'Kometa to małe ciało lodowe i skalne krążące wokół Słońca.',
@@ -917,7 +917,7 @@ export default [
         ],
       },
       {
-        image: require('./space2/space-station.png'),
+        image: require('./space2/space-station.jpg'),
         description: 'Stacja kosmiczna',
         facts: [
           'Stacja kosmiczna krąży wokół Ziemi na niskiej orbicie.',

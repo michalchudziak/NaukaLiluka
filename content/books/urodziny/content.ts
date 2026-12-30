@@ -2,51 +2,43 @@ import type { Book } from '@/types/book';
 
 const urodziny: Book = {
   book: {
-    title: 'Urodziny',
+    title: 'Urodziny Feli',
     pages: [
       {
-        sentences: ['Dziś są urodziny Karola.'],
-        image: require('./urodziny-page-01.png'),
+        sentences: ['Dziś są urodziny Feli.'],
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['Wszyscy są w domu.'],
-        image: require('./urodziny-page-02.png'),
+        sentences: ['Babcia niesie smaczne ciasto.'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['Mama ma prezent dla Karola.'],
-        image: require('./urodziny-page-03.png'),
+        sentences: ['Olek ma prezent dla Feli.'],
+        image: require('./page-03.jpg'),
       },
       {
-        sentences: ['Tata też ma prezent dla Karola.'],
-        image: require('./urodziny-page-04.png'),
+        sentences: ['Fela ma cztery lata.'],
+        image: require('./page-04.jpg'),
       },
       {
-        sentences: ['Karolcia też ma prezent dla Karola.'],
-        image: require('./urodziny-page-05.png'),
+        sentences: ['Fela zdmuchuje świeczki.'],
+        image: require('./page-05.jpg'),
       },
       {
-        sentences: ['Ile lat ma Karol?'],
-        image: require('./urodziny-page-06.png'),
-      },
-      {
-        sentences: ['Karol ma pięć lat.'],
-        image: require('./urodziny-page-07.png'),
-      },
-      {
-        sentences: ['To są udane urodziny.'],
-        image: require('./urodziny-page-08.png'),
+        sentences: ['To są wesołe urodziny.'],
+        image: require('./page-06.jpg'),
       },
     ],
   },
   words: [
-    ['urodziny', 'Karola', 'prezent'],
-    ['ma', 'pięć', 'lat'],
-    ['Dziś', 'Ile', 'dla'],
+    ['urodziny', 'Feli', 'prezent'],
+    ['dla', 'cztery', 'lata'],
+    ['zdmuchuje', 'świeczki', 'wesołe'],
   ],
   sentences: [
-    ['Karolcia ma urodziny.', 'Lora ma prezent.', 'Tata ma prezent.'],
-    ['Lora ma pięć lat.', 'Karolcia ma pięć lat.', 'Kto ma pięć lat?'],
-    ['Ile lat ma tata?', 'Ile lat ma mama?', 'To są wesołe urodziny.'],
+    ['Gdzie jest prezent?', 'Bronka kupuje prezent.', 'Dziś mama ma urodziny.'],
+    ['Olek ma cztery lata.', 'Tata ma cztery jabłka.', 'Dziadek ma prezent dla Feli.'],
+    ['Kto zdmuchuje świeczki?', 'Mama kupuje świeczki.', 'Gdzie są świeczki?'],
   ],
 };
 

@@ -2,22 +2,30 @@ import { Tabs } from 'expo-router';
 import { StyleSheet, useWindowDimensions } from 'react-native';
 import { HapticTab } from '@/components/HapticTab';
 import { ThemedTitle } from '@/components/ThemedTitle';
-import { IconSymbol } from '@/components/ui/IconSymbol';
+import { TabIcon } from '@/components/ui/TabIcon';
 import {
-  ForestCampTheme,
-  forestCampShadow,
-  forestCampTypography,
-  getForestCampMetrics,
+  getKittyMetrics,
+  KittyTheme,
+  kittyShadow,
+  kittyTypography,
   spacing,
-} from '@/constants/ForestCampTheme';
+} from '@/constants/KittyTheme';
 import { useTranslation } from '@/hooks/useTranslation';
 
 const MAX_TAB_BAR_WIDTH = 600;
 
+const icons = {
+  day: require('@/assets/images/icons/day.png'),
+  reading: require('@/assets/images/icons/reading.png'),
+  math: require('@/assets/images/icons/math.png'),
+  drawings: require('@/assets/images/icons/drawings.png'),
+  settings: require('@/assets/images/icons/settings.png'),
+};
+
 export default function TabLayout() {
   const { t } = useTranslation();
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
   const isTablet = metrics.isTablet;
   const tabBarInset = isTablet ? Math.max(spacing.xl, (width - MAX_TAB_BAR_WIDTH) / 2) : spacing.xl;
 
@@ -26,15 +34,15 @@ export default function TabLayout() {
       initialRouteName="my-day"
       screenOptions={{
         sceneStyle: {
-          backgroundColor: ForestCampTheme.colors.background,
+          backgroundColor: KittyTheme.colors.background,
         },
-        tabBarActiveTintColor: ForestCampTheme.colors.primaryStrong,
-        tabBarInactiveTintColor: ForestCampTheme.colors.textMuted,
+        tabBarActiveTintColor: KittyTheme.colors.primaryStrong,
+        tabBarInactiveTintColor: KittyTheme.colors.textMuted,
         headerShown: false,
         headerShadowVisible: false,
-        headerStyle: { backgroundColor: ForestCampTheme.colors.background },
+        headerStyle: { backgroundColor: KittyTheme.colors.background },
         headerTitleAlign: 'center',
-        headerTintColor: ForestCampTheme.colors.primaryStrong,
+        headerTintColor: KittyTheme.colors.primaryStrong,
         headerTitle: ({ children }) => <ThemedTitle>{children}</ThemedTitle>,
         tabBarButton: HapticTab,
         tabBarHideOnKeyboard: true,
@@ -60,21 +68,21 @@ export default function TabLayout() {
         options={{
           headerShown: true,
           title: t('tabs.myDay'),
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="today" color={color} />,
+          tabBarIcon: ({ focused }) => <TabIcon source={icons.day} focused={focused} />,
         }}
       />
       <Tabs.Screen
         name="reading"
         options={{
           title: t('tabs.reading'),
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="menu-book" color={color} />,
+          tabBarIcon: ({ focused }) => <TabIcon source={icons.reading} focused={focused} />,
         }}
       />
       <Tabs.Screen
         name="math"
         options={{
           title: t('tabs.math'),
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="calculate" color={color} />,
+          tabBarIcon: ({ focused }) => <TabIcon source={icons.math} focused={focused} />,
         }}
       />
       <Tabs.Screen
@@ -82,14 +90,14 @@ export default function TabLayout() {
         options={{
           headerShown: true,
           title: t('tabs.pictures'),
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="draw" color={color} />,
+          tabBarIcon: ({ focused }) => <TabIcon source={icons.drawings} focused={focused} />,
         }}
       />
       <Tabs.Screen
         name="settings"
         options={{
           title: t('tabs.settings'),
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="settings" color={color} />,
+          tabBarIcon: ({ focused }) => <TabIcon source={icons.settings} focused={focused} />,
         }}
       />
     </Tabs>
@@ -101,9 +109,9 @@ const styles = StyleSheet.create({
     marginHorizontal: spacing.xl,
     alignSelf: 'center',
     borderWidth: 1,
-    borderColor: ForestCampTheme.colors.border,
-    backgroundColor: ForestCampTheme.colors.tabSurface,
-    ...forestCampShadow,
+    borderColor: KittyTheme.colors.border,
+    backgroundColor: KittyTheme.colors.tabSurface,
+    ...kittyShadow,
   },
   tabBarPhone: {
     height: 78,
@@ -116,14 +124,14 @@ const styles = StyleSheet.create({
     paddingBottom: 14,
   },
   tabLabelPhone: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 11,
-    lineHeight: 14,
+    lineHeight: 17,
   },
   tabLabelTablet: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 13,
-    lineHeight: 16,
+    lineHeight: 20,
   },
   tabItemPhone: {
     paddingVertical: 2,

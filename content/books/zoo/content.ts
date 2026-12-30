@@ -2,39 +2,51 @@ import type { Book } from '@/types/book';
 
 const zoo: Book = {
   book: {
-    title: 'Wycieczka do Zoo',
+    title: 'Fela w zoo',
     pages: [
       {
-        sentences: ['Karol widzi małpę.'],
-        image: require('./zoo-page-01.png'),
+        sentences: ['Dziś Fela idzie do zoo.'],
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['Karolcia widzi słonia.'],
-        image: require('./zoo-page-02.png'),
+        sentences: ['Tata widzi słonia.'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['Karol widzi słonia.'],
-        image: require('./zoo-page-03.png'),
+        sentences: ['Olek ma banana.'],
+        image: require('./page-03.jpg'),
       },
       {
-        sentences: ['Tata widzi lwa.'],
-        image: require('./zoo-page-04.png'),
+        sentences: ['Kto je banana?'],
+        image: require('./page-04.jpg'),
       },
       {
-        sentences: ['Mama widzi zwierzęta.'],
-        image: require('./zoo-page-05.png'),
+        sentences: ['Tu siedzi małpa.'],
+        image: require('./page-05.jpg'),
+      },
+      {
+        sentences: ['Lew głośno ryczy.'],
+        image: require('./page-06.jpg'),
+      },
+      {
+        sentences: ['Fela też głośno ryczy.'],
+        image: require('./page-07.jpg'),
+      },
+      {
+        sentences: ['Lew cicho siedzi i słucha.'],
+        image: require('./page-08.jpg'),
       },
     ],
   },
   words: [
-    ['zoo', 'widzi', 'też'],
-    ['małpę', 'banana', 'je'],
-    ['słonia', 'lwa', 'zwierzęta'],
+    ['zoo', 'widzi', 'słonia'],
+    ['ma', 'banana', 'małpa'],
+    ['Lew', 'głośno', 'ryczy'],
   ],
   sentences: [
-    ['Lora idzie do zoo.', 'Gdzie jest zoo?', 'Karolcia widzi zwierzęta.'],
-    ['Karol je banana.', 'Mama widzi małpę.', 'Tata je banana.'],
-    ['Karolcia widzi słonia.', 'Mama widzi lwa.', 'Gdzie są zwierzęta?'],
+    ['Bronka widzi słonia.', 'Kto idzie do zoo?', 'Mama jest w zoo.'],
+    ['Bronka ma banana.', 'Gdzie jest małpa?', 'Tata ma książkę.'],
+    ['Lew jest w zoo.', 'Olek głośno czyta książkę.', 'Kto głośno ryczy?'],
   ],
 };
 

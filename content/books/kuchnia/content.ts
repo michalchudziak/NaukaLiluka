@@ -5,44 +5,40 @@ const kuchnia: Book = {
     title: 'Kuchnia',
     pages: [
       {
-        sentences: ['Wszyscy są w domu.'],
-        image: require('./kuchnia-page-01.png'),
+        sentences: ['Mama piecze ciasto w kuchni.'],
+        image: require('./page-01.jpg'),
       },
       {
-        sentences: ['Tata siedzi na kanapie.'],
-        image: require('./kuchnia-page-02.png'),
+        sentences: ['Olek niesie mąkę.'],
+        image: require('./page-02.jpg'),
       },
       {
-        sentences: ['Tata też siedzi na kanapie.'],
-        image: require('./kuchnia-page-03.png'),
+        sentences: ['Fela pomaga i miesza.'],
+        image: require('./page-03.jpg'),
       },
       {
-        sentences: ['Kto jest w kuchni?'],
-        image: require('./kuchnia-page-04.png'),
+        sentences: ['Fela jest brudna i się śmieje.'],
+        image: require('./page-04.jpg'),
       },
       {
-        sentences: ['Mama jest w kuchni.'],
-        image: require('./kuchnia-page-05.png'),
+        sentences: ['Mama też jest brudna.'],
+        image: require('./page-05.jpg'),
       },
       {
-        sentences: ['Mama gotuje smaczny obiad.'],
-        image: require('./kuchnia-page-06.png'),
-      },
-      {
-        sentences: ['Karolcia pomaga w kuchni.'],
-        image: require('./kuchnia-page-07.png'),
+        sentences: ['Wszyscy jedzą smaczne ciasto.'],
+        image: require('./page-06.jpg'),
       },
     ],
   },
   words: [
-    ['gotuje', 'kuchni', 'pomaga'],
-    ['talerz', 'łyżka', 'obiad'],
-    ['smaczny', 'ciepły', 'Kto'],
+    ['kuchni', 'piecze', 'ciasto'],
+    ['pomaga', 'miesza', 'mąkę'],
+    ['brudna', 'czysta', 'smaczne'],
   ],
   sentences: [
-    ['Tata gotuje w kuchni.', 'Tata pomaga w kuchni.', 'Karol pomaga w domu.'],
-    ['Gdzie jest talerz?', 'Gdzie jest łyżka?', 'Tata ma talerz.'],
-    ['Kto jest w domu?', 'Talerz jest ciepły.', 'Kto jest w lesie?'],
+    ['Babcia piecze ciasto.', 'Tata jest w kuchni.', 'Kto piecze chleb?'],
+    ['Olek pomaga w kuchni.', 'Bronka miesza zupę.', 'Mama kupuje mąkę.'],
+    ['Bronka jest czysta.', 'Tu jest smaczne ciasto.', 'Kto ma smaczne jabłka?'],
   ],
 };
 

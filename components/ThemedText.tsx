@@ -1,6 +1,7 @@
 import { StyleSheet, Text, type TextProps } from 'react-native';
 
 import { Colors } from '@/constants/Colors';
+import { KittyTheme } from '@/constants/KittyTheme';
 
 export type ThemedTextProps = TextProps & {
   color?: string;
@@ -51,6 +52,6 @@ const styles = StyleSheet.create({
   link: {
     lineHeight: 30,
     fontSize: 16,
-    color: '#0a7ea4',
+    color: KittyTheme.colors.primaryStrong,
   },
 });

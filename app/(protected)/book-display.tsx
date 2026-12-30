@@ -10,7 +10,7 @@ import Animated, {
 import { AutoSizeText } from '@/components/AutoSizeText';
 import { ThemedText } from '@/components/ThemedText';
 import { ThemedView } from '@/components/ThemedView';
-import { spacing } from '@/constants/ForestCampTheme';
+import { spacing } from '@/constants/KittyTheme';
 import { books } from '@/content/books';
 import { useAppSettings } from '@/hooks/useSettings';
 
@@ -127,7 +127,7 @@ export default function BookDisplayScreen() {
             {book.book.title}
           </ThemedText>
           <ThemedView style={styles.summaryTextContainer}>
-            <ThemedView>
+            <ThemedView style={styles.summarySentences}>
               {allSentences.map((sentence) => (
                 <ThemedText
                   key={sentence}
@@ -211,6 +211,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing.xl,
     backgroundColor: 'transparent',
     alignItems: 'center',
+  },
+  summarySentences: {
+    backgroundColor: 'transparent',
   },
   summaryText: {
     fontSize: 48,

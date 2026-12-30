@@ -7,12 +7,12 @@ import { StateActionRow } from '@/components/StateActionRow';
 import { ThemedText } from '@/components/ThemedText';
 import { ThemedView } from '@/components/ThemedView';
 import {
-  ForestCampTheme,
-  forestCampSoftShadow,
-  forestCampTypography,
-  getForestCampMetrics,
+  getKittyMetrics,
+  KittyTheme,
+  kittySoftShadow,
+  kittyTypography,
   spacing,
-} from '@/constants/ForestCampTheme';
+} from '@/constants/KittyTheme';
 import { useChooseNoRepItems, useNoRepStatus } from '@/hooks/useNoRep';
 import { usePresentationLaunch } from '@/hooks/usePresentationLaunch';
 import { useRoutinePlan } from '@/hooks/useRoutinePlan';
@@ -20,11 +20,11 @@ import { useTranslation } from '@/hooks/useTranslation';
 import { type ContentType, serializeCompletion } from '@/shared/presentation';
 
 // eslint-disable-next-line @typescript-eslint/no-require-imports
-const guideImage = require('@/assets/images/guides/no-rep.png');
+const guideImage = require('@/assets/images/guides/no-rep.jpg');
 
 export default function NoRepScreen() {
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
   const { t } = useTranslation();
   const router = useRouter();
   const [selectedColor, setSelectedColor] = useState('#000000');
@@ -159,7 +159,7 @@ export default function NoRepScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: ForestCampTheme.colors.background,
+    backgroundColor: KittyTheme.colors.background,
   },
   scrollContent: {
     flexGrow: 1,
@@ -168,13 +168,13 @@ const styles = StyleSheet.create({
   },
   guideCard: {
     width: '100%',
-    borderRadius: ForestCampTheme.radius.xl,
+    borderRadius: KittyTheme.radius.xl,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
-    backgroundColor: ForestCampTheme.colors.card,
+    borderColor: KittyTheme.colors.border,
+    backgroundColor: KittyTheme.colors.card,
     padding: spacing.lg,
     alignSelf: 'center',
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   guideRow: {
     flexDirection: 'row',
@@ -182,46 +182,46 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   guideImage: {
-    borderRadius: ForestCampTheme.radius.md,
+    borderRadius: KittyTheme.radius.md,
   },
   guideTextWrap: {
     flex: 1,
     gap: spacing.xs,
   },
   guideTitle: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 17,
-    lineHeight: 22,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 26,
+    color: KittyTheme.colors.title,
   },
   guideBody: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 14,
     lineHeight: 20,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
   },
   actionsCard: {
     width: '100%',
-    borderRadius: ForestCampTheme.radius.xl,
+    borderRadius: KittyTheme.radius.xl,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
-    backgroundColor: ForestCampTheme.colors.card,
+    borderColor: KittyTheme.colors.border,
+    backgroundColor: KittyTheme.colors.card,
     padding: spacing.lg,
     gap: spacing.md,
     alignSelf: 'center',
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   counter: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 15,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
   },
   textContainer: {
     width: '100%',
-    borderRadius: ForestCampTheme.radius.md,
-    backgroundColor: ForestCampTheme.colors.cardMuted,
+    borderRadius: KittyTheme.radius.md,
+    backgroundColor: KittyTheme.colors.cardMuted,
     borderWidth: 1,
-    borderColor: ForestCampTheme.colors.border,
+    borderColor: KittyTheme.colors.border,
     flexDirection: 'row',
     justifyContent: 'space-between',
     paddingHorizontal: spacing.lg,

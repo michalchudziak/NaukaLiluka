@@ -2,12 +2,12 @@ import { StyleSheet, TouchableOpacity, useWindowDimensions, View } from 'react-n
 import { ThemedText } from '@/components/ThemedText';
 import { ThemedView } from '@/components/ThemedView';
 import {
-  ForestCampTheme,
-  forestCampSoftShadow,
-  forestCampTypography,
-  getForestCampMetrics,
+  getKittyMetrics,
+  KittyTheme,
+  kittySoftShadow,
+  kittyTypography,
   spacing,
-} from '@/constants/ForestCampTheme';
+} from '@/constants/KittyTheme';
 import {
   Circle,
   Diamond,
@@ -54,12 +54,12 @@ const shapes: ShapeType[] = [
 
 export function ShapePicker({ selectedShape, onShapeSelect, label }: ShapePickerProps) {
   const { width } = useWindowDimensions();
-  const metrics = getForestCampMetrics(width);
+  const metrics = getKittyMetrics(width);
 
   const renderShape = (shape: ShapeType) => {
     const shapeProps = {
       size: metrics.isTablet ? 34 : 28,
-      color: ForestCampTheme.colors.primaryStrong,
+      color: KittyTheme.colors.primaryStrong,
     };
 
     switch (shape) {
@@ -112,19 +112,19 @@ const styles = StyleSheet.create({
   container: {
     alignItems: 'center',
     marginTop: spacing.xl,
-    borderRadius: ForestCampTheme.radius.lg,
-    backgroundColor: ForestCampTheme.colors.cardMuted,
+    borderRadius: KittyTheme.radius.lg,
+    backgroundColor: KittyTheme.colors.cardMuted,
     borderWidth: 2,
-    borderColor: ForestCampTheme.colors.border,
+    borderColor: KittyTheme.colors.border,
     padding: spacing.lg,
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   label: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 18,
-    lineHeight: 22,
+    lineHeight: 27,
     marginBottom: spacing.md,
-    color: ForestCampTheme.colors.title,
+    color: KittyTheme.colors.title,
   },
   shapeSwatches: {
     flexDirection: 'row',
@@ -138,21 +138,21 @@ const styles = StyleSheet.create({
   shapeSwatch: {
     width: 54,
     height: 54,
-    borderRadius: ForestCampTheme.radius.sm,
+    borderRadius: KittyTheme.radius.sm,
     borderWidth: 2,
-    borderColor: 'rgba(47,134,83,0.2)',
-    backgroundColor: '#ffffff',
+    borderColor: KittyTheme.colors.border,
+    backgroundColor: KittyTheme.colors.surface,
     justifyContent: 'center',
     alignItems: 'center',
-    ...forestCampSoftShadow,
+    ...kittySoftShadow,
   },
   shapeSwatchTablet: {
     width: 62,
     height: 62,
   },
   selectedSwatch: {
-    borderColor: ForestCampTheme.colors.primaryStrong,
+    borderColor: KittyTheme.colors.primaryStrong,
     borderWidth: 3,
-    backgroundColor: ForestCampTheme.colors.card,
+    backgroundColor: KittyTheme.colors.card,
   },
 });

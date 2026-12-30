@@ -1,6 +1,7 @@
 import { Pressable, StyleSheet, View } from 'react-native';
-import { ForestCampTheme, forestCampTypography, spacing } from '@/constants/ForestCampTheme';
+import { KittyTheme, kittyTypography, spacing } from '@/constants/KittyTheme';
 import { ThemedText } from './ThemedText';
+import { PawIcon } from './ui/PawIcon';
 
 interface StateActionRowProps {
   title: string;
@@ -30,7 +31,12 @@ export function StateActionRow({
       ]}
       onPress={onPress}
     >
-      <View style={[styles.dot, isCompleted ? styles.dotCompleted : styles.dotPending]} />
+      <View style={[styles.paw, isCompleted ? styles.pawCompleted : styles.pawPending]}>
+        <PawIcon
+          size={20}
+          color={isCompleted ? KittyTheme.colors.success : KittyTheme.colors.warning}
+        />
+      </View>
       <View style={styles.textWrap}>
         <ThemedText style={styles.title}>{title}</ThemedText>
         <ThemedText style={styles.subtitle}>{subtitle}</ThemedText>
@@ -43,10 +49,10 @@ export function StateActionRow({
 const styles = StyleSheet.create({
   row: {
     minHeight: 64,
-    borderRadius: ForestCampTheme.radius.md,
+    borderRadius: KittyTheme.radius.md,
     borderWidth: 1,
-    borderColor: ForestCampTheme.colors.border,
-    backgroundColor: '#ffffff',
+    borderColor: KittyTheme.colors.border,
+    backgroundColor: KittyTheme.colors.surface,
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.md,
     flexDirection: 'row',
@@ -54,42 +60,44 @@ const styles = StyleSheet.create({
     gap: spacing.md,
   },
   rowDone: {
-    backgroundColor: '#f3f9ec',
+    backgroundColor: KittyTheme.colors.successSoft,
   },
   rowPressed: {
     opacity: 0.75,
   },
-  dot: {
-    width: 12,
-    height: 12,
+  paw: {
+    width: 36,
+    height: 36,
     borderRadius: 999,
+    alignItems: 'center',
+    justifyContent: 'center',
   },
-  dotPending: {
-    backgroundColor: ForestCampTheme.colors.warning,
+  pawPending: {
+    backgroundColor: KittyTheme.colors.warningSoft,
   },
-  dotCompleted: {
-    backgroundColor: ForestCampTheme.colors.success,
+  pawCompleted: {
+    backgroundColor: KittyTheme.colors.successSoft,
   },
   textWrap: {
     flex: 1,
     gap: spacing.xxs,
   },
   title: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 17,
-    lineHeight: 20,
-    color: ForestCampTheme.colors.title,
+    lineHeight: 26,
+    color: KittyTheme.colors.title,
   },
   subtitle: {
-    ...forestCampTypography.body,
+    ...kittyTypography.body,
     fontSize: 13,
     lineHeight: 16,
-    color: ForestCampTheme.colors.textMuted,
+    color: KittyTheme.colors.textMuted,
   },
   arrow: {
-    ...forestCampTypography.heading,
+    ...kittyTypography.heading,
     fontSize: 20,
-    lineHeight: 20,
-    color: ForestCampTheme.colors.primaryStrong,
+    lineHeight: 30,
+    color: KittyTheme.colors.primaryStrong,
   },
 });

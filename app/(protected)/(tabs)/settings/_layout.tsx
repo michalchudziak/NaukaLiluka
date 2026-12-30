@@ -1,6 +1,6 @@
 import { Stack } from 'expo-router';
 import { ThemedTitle } from '@/components/ThemedTitle';
-import { ForestCampTheme } from '@/constants/ForestCampTheme';
+import { KittyTheme } from '@/constants/KittyTheme';
 import { useTranslation } from '@/hooks/useTranslation';
 
 export default function SettingsLayout() {
@@ -10,18 +10,15 @@ export default function SettingsLayout() {
     <Stack
       screenOptions={{
         headerShadowVisible: false,
-        headerStyle: { backgroundColor: ForestCampTheme.colors.background },
+        headerStyle: { backgroundColor: KittyTheme.colors.background },
         headerTitleAlign: 'center',
         headerBackButtonDisplayMode: 'minimal',
-        headerTintColor: ForestCampTheme.colors.primaryStrong,
+        headerTintColor: KittyTheme.colors.primaryStrong,
         headerTitle: ({ children }) => <ThemedTitle>{children}</ThemedTitle>,
       }}
     >
       <Stack.Screen name="index" options={{ title: t('tabs.settings') }} />
-      <Stack.Screen
-        name="child-profile"
-        options={{ title: t('settings.childProfile.manage') }}
-      />
+      <Stack.Screen name="child-profile" options={{ title: t('settings.childProfile.manage') }} />
       <Stack.Screen name="reading-norep" options={{ title: t('settings.reading.noRepSettings') }} />
       <Stack.Screen
         name="reading-interval"
